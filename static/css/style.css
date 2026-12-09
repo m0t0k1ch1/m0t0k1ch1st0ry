@@ -101,7 +101,6 @@ section.article-content article.content span.dead-link {
 }
 
 section.article-content article.content sup.dead-link-ref {
-  margin-left: 0.1em;
   font-size: 0.7em;
   white-space: nowrap;
 }
@@ -111,7 +110,7 @@ section.article-content article.content sup.dead-link-ref a {
 }
 
 section.article-content article.content sup.dead-link-ref a::before {
-  content: "[リンク切れ " attr(data-number) "]";
+  content: "〔リンク切れ " attr(data-number) "〕";
 }
 
 section.article-content article.content aside.dead-links {

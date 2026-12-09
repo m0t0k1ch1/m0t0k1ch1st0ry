@@ -1,5 +1,5 @@
 {{- if in hugo.Data.dead_links .Destination -}}
-  {{ .Text | safeHTML }} [リンク切れ: {{ .Destination }}]
+  {{ .Text | safeHTML }}〔リンク切れ: {{ .Destination }}〕
 {{- else -}}
   <a href="{{ .Destination | safeURL }}" target="_blank">{{ .Text | safeHTML }}</a>
 {{- end -}}
