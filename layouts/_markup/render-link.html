@@ -1,4 +1,4 @@
-{{- if in hugo.Data.dead_links .Destination -}}
+{{- if in (index hugo.Data "dead-links") .Destination -}}
   {{- $urls := .Page.Store.Get "deadLinks" | default slice -}}
   {{- if not (in $urls .Destination) -}}
     {{- $urls = $urls | append .Destination -}}
