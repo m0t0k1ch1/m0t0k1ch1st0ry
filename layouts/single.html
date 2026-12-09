@@ -51,6 +51,16 @@
       <div class="tile is-8 is-vertical">
         <article class="content">
           {{ .Content }}
+          {{ with .Store.Get "deadLinks" }}
+          <aside class="dead-links">
+            <p>リンク切れ</p>
+            <ol>
+              {{ range $i, $url := . }}
+              <li id="dead-link-{{ add $i 1 }}">{{ $url }}</li>
+              {{ end }}
+            </ol>
+          </aside>
+          {{ end }}
         </article>
       </div>
       <div class="tile is-2 is-vertical">

@@ -94,6 +94,47 @@ section.article-content article.content div.github a > span > span {
   overflow-wrap: anywhere;
 }
 
+section.article-content article.content span.dead-link {
+  text-decoration: underline dotted hsl(0, 0%, 71%);
+  text-underline-offset: 0.2em;
+}
+
+section.article-content article.content sup.dead-link-ref {
+  margin-left: 0.1em;
+  font-size: 0.7em;
+  white-space: nowrap;
+}
+
+section.article-content article.content sup.dead-link-ref a {
+  color: hsl(0, 0%, 48%);
+}
+
+section.article-content article.content sup.dead-link-ref a::before {
+  content: "[リンク切れ " attr(data-number) "]";
+}
+
+section.article-content article.content aside.dead-links {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid hsl(0, 0%, 96%);
+  color: hsl(0, 0%, 48%);
+  font-size: 0.8rem;
+}
+
+section.article-content article.content aside.dead-links p {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+section.article-content article.content aside.dead-links ol {
+  margin-top: 0;
+  margin-left: 1.5em;
+}
+
+section.article-content article.content aside.dead-links li {
+  overflow-wrap: anywhere;
+}
+
 section.article-not-found div.content {
   padding: 10rem 0;
 }
