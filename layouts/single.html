@@ -53,7 +53,7 @@
           {{ .Content }}
           {{ with .Store.Get "deadLinks" }}
           <aside class="dead-links">
-            <p>リンク切れ</p>
+            <h2>リンク切れ</h2>
             <ol>
               {{ range $i, $url := . }}
               <li id="dead-link-{{ add $i 1 }}">{{ $url }}</li>

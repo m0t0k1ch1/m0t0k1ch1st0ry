@@ -121,9 +121,14 @@ section.article-content article.content aside.dead-links {
   font-size: 0.8rem;
 }
 
-section.article-content article.content aside.dead-links p {
-  margin-bottom: 0.5rem;
+section.article-content article.content aside.dead-links h2 {
+  margin: 0 0 0.5rem;
+  padding: 0;
+  border-bottom: none;
+  color: inherit;
+  font-size: inherit;
   font-weight: 600;
+  line-height: inherit;
 }
 
 section.article-content article.content aside.dead-links ol {
