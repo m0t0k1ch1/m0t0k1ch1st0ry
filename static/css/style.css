@@ -95,6 +95,7 @@ section.article-content article.content div.github a > span > span {
 }
 
 section.article-content article.content span.dead-link {
+  color: hsl(0, 0%, 60%);
   text-decoration: underline dotted hsl(0, 0%, 71%);
   text-underline-offset: 0.2em;
 }
