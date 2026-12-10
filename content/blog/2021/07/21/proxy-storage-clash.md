@@ -110,4 +110,4 @@ $ npx hardhat test
 
 が、このテストが通ったということは、delegatecall された `setOwner` の引数である `newOwner` によって proxy コントラクトの `implementation` が上書きされた、すなわち proxy storage clash が発生したということです。相当ヤバいです。
 
-一般的な回避方法が知りたい方は [The State of Smart Contract Upgrades](https://blog.openzeppelin.com/the-state-of-smart-contract-upgrades) を参照してください。スマートコントラクトの upgradability に関する基礎がまとまった良記事です。
+一般的な回避方法が知りたい方は [The State of Smart Contract Upgrades](https://www.openzeppelin.com/news/the-state-of-smart-contract-upgrades) を参照してください。スマートコントラクトの upgradability に関する基礎がまとまった良記事です。

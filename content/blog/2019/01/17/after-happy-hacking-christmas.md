@@ -70,7 +70,7 @@ ref. [SantaClausToken Token Holders](https://ropsten.etherscan.io/token/tokenhol
 
 中難度とは言え、Letter よりはかなり難易度の高いパズルです。このパズルが要求するテクニックは「Reentrancy ができること」です。
 
-ref. [Reentrancy](https://consensys.github.io/smart-contract-best-practices/known_attacks/#reentrancy)
+ref. [Reentrancy](https://consensysdiligence.github.io/smart-contract-best-practices/attacks/reentrancy)
 
 この Reentrancy はとても有名な攻撃手法の 1 つなので、ご存知な方も多いと思いますが、これを攻撃者の立場で実際に実行したことがある方は少ないのではないでしょうか？
 
