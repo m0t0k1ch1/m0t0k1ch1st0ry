@@ -5,7 +5,7 @@ tags: ['hugo', 'wercker']
 title: 'Hugo ＋ wercker ＋ GitHub Pages でブログ管理'
 ---
 
-[Octopress](http://octopress.org) ＋ [GitHub Pages](https://pages.github.com) で管理してた当ブログを [Hugo](http://gohugo.io) ＋ [wercker](http://wercker.com) ＋ [GitHub Pages](https://pages.github.com/) で管理するようにしましたメモ。最近プライベートで新しいもの触れてなかったので結構楽しかった。
+[Octopress](http://octopress.org) ＋ [GitHub Pages](https://pages.github.com) で管理してた当ブログを [Hugo](http://gohugo.io) ＋ [wercker](http://wercker.com) ＋ [GitHub Pages](https://pages.github.com) で管理するようにしましたメモ。最近プライベートで新しいもの触れてなかったので結構楽しかった。
 
 <!--more-->
 
