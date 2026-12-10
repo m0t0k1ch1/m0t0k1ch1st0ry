@@ -34,7 +34,7 @@ title: 'Happy Hacking Christmas'
 
 ## 分散型サンタクロース（という名の [鎖野郎](https://twitter.com/leo_hio/status/1021570150888222720) 諸兄姉への挑戦状）
 
-🎅 [SantaClaus contract](https://ropsten.etherscan.io/address/0x05d9cbee05e82d492ad66842fc7c0cb363b384ea#code)
+🎅[SantaClaus contract](https://ropsten.etherscan.io/address/0x05d9cbee05e82d492ad66842fc7c0cb363b384ea#code)
 
 ^ こちらが、Ethereum（Ropsten testnet）上にデプロイされた分散型サンタクロースです。かわいいですね。
 
@@ -49,23 +49,23 @@ title: 'Happy Hacking Christmas'
 パズルに関連する contract の概要を以下にまとめます。
 
 - **Letter**（低難度パズル）
-  - 💌 [Letter contract](https://ropsten.etherscan.io/address/0xbade12c0bd7943a066e77f0466d529d78d2f70db#code)
+  - 💌[Letter contract](https://ropsten.etherscan.io/address/0xbade12c0bd7943a066e77f0466d529d78d2f70db#code)
   - SantaClaus へのお手紙です
   - SantaClausToken をもらうには、チップを包んで封をする必要があります
 - **ChristmasStocking**（中難度パズル）
-  - 🧦 [ChristmasStockin contractg](https://ropsten.etherscan.io/address/0x408f56c4541bd00ec836102d06f7ee6a2a820678#code)
+  - 🧦[ChristmasStockin contractg](https://ropsten.etherscan.io/address/0x408f56c4541bd00ec836102d06f7ee6a2a820678#code)
   - SantaClaus がプレゼントを入れるための靴下です
   - SantaClausToken をもらうには、この中に賄賂を仕込む必要があります
 - **ChristmasTree**（高難度パズル）
-  - 🎄 [ChristmasTree contract](https://ropsten.etherscan.io/address/0x0a97246d46703f72b5c34828f80171f005f66c60#code)
+  - 🎄[ChristmasTree contract](https://ropsten.etherscan.io/address/0x0a97246d46703f72b5c34828f80171f005f66c60#code)
   - お祈りをしたり、飾りつけをしたりすることができる、クリスマスツリーです
   - SantaClausToken をもらうには、たくさんたくさんお祈りをする必要があります
 - **SantaClaus**
-  - 🎅 [SantaClaus contract](https://ropsten.etherscan.io/address/0x05d9cbee05e82d492ad66842fc7c0cb363b384ea#code)
+  - 🎅[SantaClaus contract](https://ropsten.etherscan.io/address/0x05d9cbee05e82d492ad66842fc7c0cb363b384ea#code)
   - 分散型サンタクロースです
   - 条件を満たした良い子にだけ、SantaClausToken（SCT）をプレゼントしてくれます
 - **SantaClausToken（SCT）**
-  - 💎 [SantaClausToken contract](https://ropsten.etherscan.io/address/0xa9b76b79e3254d7835401a8b43af2fac93a83f2d#code)
+  - 💎[SantaClausToken contract](https://ropsten.etherscan.io/address/0xa9b76b79e3254d7835401a8b43af2fac93a83f2d#code)
   - パズルを解いた証です
   - 中身は、SantaClaus しか transfer できない ERC20 トークンです
 
@@ -131,13 +131,13 @@ SCT を獲得した方は、是非こちらに名前を刻んでいただけた�
 
 最後になってしまいましたが、今回の ex-KAYAC Advent Calendar 2018 を立ち上げ（させ）た身として、参加してくださった皆さんにお礼を申し上げたいと思います。
 
-**突拍子もない企画に乗っかっていただき、本当にありがとうございました 🙏**
+**突拍子もない企画に乗っかっていただき、本当にありがとうございました🙏**
 
 まさにカヤックの文化の 1 つである「乗っかる」が体現された第 1 回 ex-KAYAC Advent Calendar だったように思います。
 
 実は、この企画自体は 1 年前に [@ryusukefuda のツイート](https://twitter.com/ryusukefuda/status/940185306220847104) を見つけたときに自分の中では開催することを心に決めており、予定通り 1 年の時を経て [当該ツイートをほじくり返した](https://twitter.com/m0t0k1ch1/status/1058232279963656192) ことによって立ち上がりました。
 
-裏方として動いてくださった [@ryusukefuda](https://twitter.com/ryusukefuda) と [@ngystks](https://twitter.com/ngystks) の両氏、ありがとうございました 🙏
+裏方として動いてくださった [@ryusukefuda](https://twitter.com/ryusukefuda) と [@ngystks](https://twitter.com/ngystks) の両氏、ありがとうございました🙏
 
 ちなみに、自分が ex-KAYAC Advent Calendar を開催してみたかった主な理由は以下です。
 

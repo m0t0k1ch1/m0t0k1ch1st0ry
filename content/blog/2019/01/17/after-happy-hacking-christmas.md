@@ -13,7 +13,7 @@ title: 'Happy Hacking Christmas の解答と狙い'
 
 本題に入る前に、パズルをプレイしてくださった皆さんに心からお礼申し上げます。
 
-**ありがとうございました 🙏**
+**ありがとうございました🙏**
 
 内心、出題直後は「つくったはいいが、、果たしてこの面倒な問題に取り組んでくださる方はいるのだろうか。。。？」と、かなり心配していたのですが、その心配もすぐさま流石の [@nakajo](https://twitter.com/nakajo) さんによってかき消され、結果的には（この記事の執筆時点で）見事 7 人の方がパズルをクリアしてくださいました（以下、8 人の SCT ホルダーのうち 1 人は自分）。
 
@@ -33,7 +33,7 @@ ref. [SantaClausToken Token Holders](https://ropsten.etherscan.io/token/tokenhol
 
 ただ、あくまで「ほどよく」でよいと思っています。具体的には、「公式な解答は存在しない状態」でよいのかなと。
 
-というのは、パズルをクリアされた [@sugaret](https://twitter.com/sugaret) さんが [聖夜の solidity クイズ！Happy Hacking Christmas 奮闘記 〜解答と解説付き〜](https://sugaret.hatenablog.com/entry/2018/12/31/184410) という記事を書いてくださっており、その中でかなり詳細な解説がなされているからこそ言えることでもあります。@sugaret さん、本当にありがとうございます 🙏🙏🙏
+というのは、パズルをクリアされた [@sugaret](https://twitter.com/sugaret) さんが [聖夜の solidity クイズ！Happy Hacking Christmas 奮闘記 〜解答と解説付き〜](https://sugaret.hatenablog.com/entry/2018/12/31/184410) という記事を書いてくださっており、その中でかなり詳細な解説がなされているからこそ言えることでもあります。@sugaret さん、本当にありがとうございます🙏🙏🙏
 
 また、「公式な解答」をつくりたくないもう 1 つの理由として
 
@@ -41,7 +41,7 @@ ref. [SantaClausToken Token Holders](https://ropsten.etherscan.io/token/tokenhol
 
 というのがあります。
 
-自分の解答も完璧なものでないとは思いますが、「公式な解答」という絶対的正解のようなものが存在してしまうことに、なんとなく違和感を覚えたというか、この企画自体の Blockchain らしさが失われてしまうのではないか？と。そう思ったがゆえの上記の判断でもあります。これもこの企画自体のメッセージとして受け取っていただければ幸いです。勝手なこだわりをお許しください 🙏
+自分の解答も完璧なものでないとは思いますが、「公式な解答」という絶対的正解のようなものが存在してしまうことに、なんとなく違和感を覚えたというか、この企画自体の Blockchain らしさが失われてしまうのではないか？と。そう思ったがゆえの上記の判断でもあります。これもこの企画自体のメッセージとして受け取っていただければ幸いです。勝手なこだわりをお許しください🙏
 
 もちろん、解答を見ようが見まいが、自分で手を動かしながらパズルを解くことに十分意味はあると思いますので、「チャレンジしたけどクリアできなかった。。。もう潔く諦めます！」という方は、是非 @sugaret さんの記事を読みながら再チャレンジしていただければと思います。
 
@@ -53,7 +53,7 @@ ref. [SantaClausToken Token Holders](https://ropsten.etherscan.io/token/tokenhol
 
 ### Letter（低難度パズル）
 
-💌 [Letter contract](https://ropsten.etherscan.io/address/0xbade12c0bd7943a066e77f0466d529d78d2f70db#code)
+💌[Letter contract](https://ropsten.etherscan.io/address/0xbade12c0bd7943a066e77f0466d529d78d2f70db#code)
 
 これは極めて簡単なパズルで、「基本的なトランザクション発行ができること」を要求しています。もう少し具体的には、
 
@@ -66,7 +66,7 @@ ref. [SantaClausToken Token Holders](https://ropsten.etherscan.io/token/tokenhol
 
 ### ChristmasStocking（中難度パズル）
 
-🧦 [ChristmasStocking contract](https://ropsten.etherscan.io/address/0x408f56c4541bd00ec836102d06f7ee6a2a820678#code)
+🧦[ChristmasStocking contract](https://ropsten.etherscan.io/address/0x408f56c4541bd00ec836102d06f7ee6a2a820678#code)
 
 中難度とは言え、Letter よりはかなり難易度の高いパズルです。このパズルが要求するテクニックは「Reentrancy ができること」です。
 
@@ -80,7 +80,7 @@ ref. [Reentrancy](https://consensysdiligence.github.io/smart-contract-best-pract
 
 ### ChristmasTree（高難度パズル）
 
-💎 [ChristmasTree contract](https://ropsten.etherscan.io/address/0xa9b76b79e3254d7835401a8b43af2fac93a83f2d#code)
+💎[ChristmasTree contract](https://ropsten.etherscan.io/address/0xa9b76b79e3254d7835401a8b43af2fac93a83f2d#code)
 
 このパズルは、今回の企画を「鎖野郎諸兄姉への挑戦状」として恥じない問題とし、クリアしてくださった方にできるだけ大きな達成感を感じていただくための「おまけ」みたいなものですね笑
 
@@ -130,4 +130,4 @@ ref. [The DAO 事件から１年  —  熱狂する ICO バブルと、こ�
 
 そんな問いを胸に 2019 年も精進していきたいと思います。
 
-やったるで 💪
+やったるで💪

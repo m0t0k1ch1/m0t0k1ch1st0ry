@@ -26,4 +26,4 @@ $ az network application-gateway show-backend-health \
 
 ただ、このコマンド、重い。20 〜 30 秒くらいはかかる。
 
-Application Gateway 関連の操作は、所要時間が他のリソースと比べてだいぶ長い。祈りを捧ぐ 🙏
+Application Gateway 関連の操作は、所要時間が他のリソースと比べてだいぶ長い。祈りを捧ぐ🙏
