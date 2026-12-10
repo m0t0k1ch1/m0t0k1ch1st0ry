@@ -25,7 +25,7 @@ title: 'vs Chef 第1回戦'
 
 ## 購入すると物凄く捗る
 
-- [入門 Chef Solo](http://www.amazon.co.jp/%E5%85%A5%E9%96%80Chef-Solo-Infrastructure-Code-ebook/dp/B00BSPH158)
+- [入門 Chef Solo](https://www.amazon.co.jp/dp/B00BSPH158)
 
 ## ローカルの初期状態
 
