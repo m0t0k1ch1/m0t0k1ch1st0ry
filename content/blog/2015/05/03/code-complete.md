@@ -7,9 +7,9 @@ title: 'CODE COMPLETE 上 - 第5章まで'
 
 3 月から「1 ヶ月 1 技術書読破」縛りを実施中なので、頭の整理も兼ねて自分用にメモ。
 
-<a href="http://www.amazon.co.jp/gp/product/489100455X/ref=as_li_ss_il?ie=UTF8&camp=247&creative=7399&creativeASIN=489100455X&linkCode=as2&tag=k1ch1-22"><img border="0" src="https://ws-fe.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=489100455X&Format=_SL250_&ID=AsinImage&MarketPlace=JP&ServiceVersion=20070822&WS=1&tag=k1ch1-22" ></a><img src="https://ir-jp.amazon-adsystem.com/e/ir?t=k1ch1-22&l=as2&o=9&a=489100455X" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
-
 <!--more-->
+
+{{< amazon "489100455X" "CODE COMPLETE 第2版 上" >}}
 
 3 月の課題本は表題の通り。4 月の課題本までは読みきってるけどアウトプットが追いついてない。インプットに偏るのよくないのでペース上げていきたい。
 

@@ -47,7 +47,8 @@ pre {
     monospace;
 }
 
-section.article-content article.content div.github:not(:last-child) {
+section.article-content article.content div.github:not(:last-child),
+section.article-content article.content div.amazon:not(:last-child) {
   margin-bottom: 1.5rem;
 }
 
@@ -63,7 +64,8 @@ section.article-content article.content .twitter-tweet {
   margin-bottom: 1.5rem !important;
 }
 
-section.article-content article.content div.github a {
+section.article-content article.content div.github a,
+section.article-content article.content div.amazon a {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -75,7 +77,8 @@ section.article-content article.content div.github a {
   font-weight: 600;
 }
 
-section.article-content article.content div.github a:hover {
+section.article-content article.content div.github a:hover,
+section.article-content article.content div.amazon a:hover {
   border-color: hsl(0, 0%, 71%);
 }
 
@@ -87,6 +90,17 @@ section.article-content article.content div.github img {
 
 section.article-content article.content div.github a > span {
   min-width: 0;
+}
+
+section.article-content article.content div.amazon a > span:first-child {
+  flex: none;
+  color: hsl(0, 0%, 48%);
+  font-weight: 400;
+}
+
+section.article-content article.content div.amazon a > span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 section.article-content article.content div.github a > span > span {
