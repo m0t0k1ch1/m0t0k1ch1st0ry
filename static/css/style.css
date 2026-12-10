@@ -92,20 +92,26 @@ section.article-content article.content div.github a > span {
   min-width: 0;
 }
 
-section.article-content article.content div.amazon a > span:first-child {
-  flex: none;
-  color: hsl(0, 0%, 48%);
-  font-weight: 400;
-}
-
-section.article-content article.content div.amazon a > span:last-child {
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
 section.article-content article.content div.github a > span > span {
   display: inline-block;
   overflow-wrap: anywhere;
+}
+
+section.article-content article.content div.amazon a {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+}
+
+section.article-content article.content div.amazon a > span {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+section.article-content article.content div.amazon a > span:last-child {
+  color: hsl(0, 0%, 48%);
+  font-size: 0.75rem;
+  font-weight: 400;
 }
 
 section.article-content article.content span.dead-link {
