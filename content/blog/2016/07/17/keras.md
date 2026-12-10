@@ -5,7 +5,7 @@ tags: ['keras', 'python']
 title: 'Keras のモデルと学習結果を保存して利用する'
 ---
 
-[Keras を使った簡単な Deep Learning](m0t0k1ch1st0ry.com/blog/2016/07/15/keras) はできたものの、そういえば学習結果は保存してなんぼなのでは、、、と思ったのでやってみた。
+[Keras を使った簡単な Deep Learning]({{< ref "/blog/2016/07/15/keras.md" >}}) はできたものの、そういえば学習結果は保存してなんぼなのでは、、、と思ったのでやってみた。
 
 <!--more-->
 
