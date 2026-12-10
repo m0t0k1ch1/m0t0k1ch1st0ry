@@ -58,7 +58,7 @@ PHP さん、さすがでした。
 
 ### お題アプリの Scala 移植
 
-[Scalatra](http://www.scalatra.org) + [Slick](https://scala-slick.org/) でこそこそがんばっていました。が、Slick にハマって、時間内には全然ムリでした。なんとか今週中に完成させて GitHub で公開してブログにまとめるとこまでいきたいと思っています。
+[Scalatra](http://www.scalatra.org) + [Slick](https://scala-slick.org) でこそこそがんばっていました。が、Slick にハマって、時間内には全然ムリでした。なんとか今週中に完成させて GitHub で公開してブログにまとめるとこまでいきたいと思っています。
 
 ## まとめ
 

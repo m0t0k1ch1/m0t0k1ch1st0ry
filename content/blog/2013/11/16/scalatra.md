@@ -25,14 +25,14 @@ title: 'Scalatra + Slick + Scalate でつくるサンプルうぇっぶアプリ
 
 ### Slick（ORM）
 
-- 公式は [こちら](https://scala-slick.org/)
+- 公式は [こちら](https://scala-slick.org)
 - ORM というか、modern database query and access library
 - `JOIN` とか `WHERE` が Scala のコレクションを扱う感覚で書けてすごくモダン
 - 神エントリー：[Slick 1.0.0 Documentation を翻訳した](http://qiita.com/krrrr38/items/488ffc49a01cca8425f8)
 
 ### Scalate（template engine）
 
-- 公式は [こちら](https://scalate.github.io/scalate/)
+- 公式は [こちら](https://scalate.github.io/scalate)
 - Scalatra にデフォルトで組み込まれてる
 - いろんなテンプレートをサポートしてる
 - 今回は HTML に Scala を普通に埋め込んでいける感じで書ける [SSP](https://scalate.github.io/scalate/documentation/ssp-reference.html) を採用
