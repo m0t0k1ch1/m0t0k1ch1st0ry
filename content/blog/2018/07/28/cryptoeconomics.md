@@ -5,7 +5,7 @@ tags: ['cryptoeconomics', 'blockchain']
 title: 'トークンエコノミーとの関係性から考える cryptoeconomics'
 ---
 
-最近は [Scrapbox](https://scrapbox.io/m0t0k1ch1) に引きこもってインプットに特化しがちだったので、、そろそろ日向に出て、少しずつ cryptoeconomist 的なアウトプットを出していこうかなと思います。
+最近は [Scrapbox](https://scrapbox.io/m1dstream-old) に引きこもってインプットに特化しがちだったので、、そろそろ日向に出て、少しずつ cryptoeconomist 的なアウトプットを出していこうかなと思います。
 
 <!--more-->
 
@@ -25,7 +25,7 @@ cryptoeconomics の定義はさておき、自分は昨年末 〜 今年の頭�
 
 別にトークンエコノミーを真っ向からディスりたいわけではなく（[PoliPoli](https://www.polipoli.work) とか、めっちゃ応援してまっせ！！）、単純に上記のような状況にモヤモヤしていたわけです。もし cryptoeconomics が重要な概念だとすると（後述しますが、自分は非常に重要だと考えています）、日本においてトークンエコノミーという言葉が先行して広まってしまったがゆえに cryptoeconomics と向き合う人が生まれにくくなっているのであれば、それは大いなる機会損失を生んでしまっているのではなかろうかと。
 
-実際、例えば最近の Ethereum 関連で議論が盛んなトピックで言うと、[Casper](https://ethresear.ch/c/casper) のプロトコル設計も cryptoeconomics の範疇ですし、[Plasma](https://ethresear.ch/c/plasma) のプロトコル設計も cryptoeconomics の範疇と言えるでしょう。また、これらは今後の Ethereum の発展にクリティカルに関与する極めて重要なプロトコルであり、日本でも興味を持っている方々は多いと思います（かく言う自分も Plasma については相当量のリサーチを行い、その重要性を肌で感じている身です）。が、これらをトークンエコノミーの範疇と言うのはちょっとイメージが違うような感じがします。
+実際、例えば最近の Ethereum 関連で議論が盛んなトピックで言うと、[Casper](https://ethresear.ch/c/proof-of-stake/5) のプロトコル設計も cryptoeconomics の範疇ですし、[Plasma](https://ethresear.ch/c/layer-2/plasma/7) のプロトコル設計も cryptoeconomics の範疇と言えるでしょう。また、これらは今後の Ethereum の発展にクリティカルに関与する極めて重要なプロトコルであり、日本でも興味を持っている方々は多いと思います（かく言う自分も Plasma については相当量のリサーチを行い、その重要性を肌で感じている身です）。が、これらをトークンエコノミーの範疇と言うのはちょっとイメージが違うような感じがします。
 
 **このような状況を受けて、まずは cryptoeconomics というキーワードの存在だけでもいいから、多くの人に認知してもらう必要性を感じ続けてきました。この記事を書いているのも、その認知が目的です。**
 

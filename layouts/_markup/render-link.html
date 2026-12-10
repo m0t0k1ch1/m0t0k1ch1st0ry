@@ -1,1 +1,16 @@
-<a href="{{ .Destination | safeURL }}" target="_blank">{{ .Text | safeHTML }}</a>
+{{- if in (index hugo.Data "dead-links") .Destination -}}
+  {{- $urls := .Page.Store.Get "deadLinks" | default slice -}}
+  {{- if not (in $urls .Destination) -}}
+    {{- $urls = $urls | append .Destination -}}
+    {{- .Page.Store.Set "deadLinks" $urls -}}
+  {{- end -}}
+  {{- $number := 0 -}}
+  {{- range $i, $url := $urls -}}
+    {{- if eq $url $.Destination -}}
+      {{- $number = add $i 1 -}}
+    {{- end -}}
+  {{- end -}}
+  <span class="dead-link">{{ .Text | safeHTML }}</span><sup class="dead-link-ref"><a href="#dead-link-{{ $number }}" aria-label="リンク切れ {{ $number }}" data-number="{{ $number }}"></a></sup>
+{{- else -}}
+  <a href="{{ .Destination | safeURL }}" target="_blank">{{ .Text | safeHTML }}</a>
+{{- end -}}

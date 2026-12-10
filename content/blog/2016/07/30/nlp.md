@@ -121,7 +121,7 @@ $ make
 $ make install
 ```
 
-続いて CaboCha 本体のインストール。[ここ](https://drive.google.com/drive/folders/0B4y35FiV1wh7cGRCUUJHVTNJRnM) から頑張って最新版（このときは 0.69）を持ってくる。
+続いて CaboCha 本体のインストール。[ここ](https://drive.google.com/drive/folders/12QKBOFCjfaPebMVnXuBTBGX4VvNb5kPF) から頑張って最新版（このときは 0.69）を持ってくる。
 
 ```sh
 $ tar jxvf cabocha-0.69.tar.bz2

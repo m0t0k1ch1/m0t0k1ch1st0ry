@@ -22,7 +22,7 @@ title: 'cryptoeconomics の「守」'
 
 ## 重要な気づき
 
-前回の記事を書いてからどんなインプットをしていたのかについては、[Scrapbox](https://scrapbox.io/m0t0k1ch1/cryptoeconomics) や [日々のツイート](https://twitter.com/m0t0k1ch1) からお察しいただければと思うのですが、その中でも重要な気づきに繋がったインプットを 2 つピックアップして、内容と感想を軽くまとめてみます。深堀りに関しては今後のアウトプットの中で進めていければと思います。
+前回の記事を書いてからどんなインプットをしていたのかについては、[Scrapbox](https://scrapbox.io/m1dstream-old) や [日々のツイート](https://twitter.com/m0t0k1ch1) からお察しいただければと思うのですが、その中でも重要な気づきに繋がったインプットを 2 つピックアップして、内容と感想を軽くまとめてみます。深堀りに関しては今後のアウトプットの中で進めていければと思います。
 
 双方、cryptoeconomist を名乗りたいのであれば必読と言える記事だと思いますので、cryptoeconomics に興味がある方は一読されることを強くオススメします。
 
@@ -34,7 +34,7 @@ ref. https://medium.com/blockchannel/a-crash-course-in-mechanism-design-for-cryp
 
 > ちょうど今、自分もこの記事の内容を消化しようと奮闘しているところです。
 
-と言っていた記事ですね。ちなみに、自分の読書メモは [こちら](https://scrapbox.io/m0t0k1ch1/A_Crash_Course_in_Mechanism_Design_for_Cryptoeconomic_Applications) です。
+と言っていた記事ですね。ちなみに、自分の読書メモは [こちら](https://scrapbox.io/m1dstream-old/A_Crash_Course_in_Mechanism_Design_for_Cryptoeconomic_Applications) です。
 
 記事の前半部分では、メカニズムデザインの基礎的な概念から、既存のメカニズムの中でも非常に強力な VCG メカニズムに至るまで、その概要が解説されています。後半部分では、Vitalik や Vlad の考えをベースにしながら、メカニズムデザインが crypto 領域でどのように活用できる可能性があるのか？活用するにあたっての勘所は何か？などについて考察されています。
 
@@ -89,7 +89,7 @@ The History of Casper は、（現時点では）全 5 chapter で構成され�
 
 以上、前回の記事を執筆した時点では気づいていなかった、cryptoeconomics の「守」に関する重要な気づきを簡単にまとめてみました。
 
-今後、cryptoeconomics の範疇は、その源流を知らない人たちによって氾濫していくんだろうなあと思います。HipHop みたいなもんです。別に自分は原理主義者ではないので、それを悪とは思いませんが、守破離の文脈において、源流を知ることは大切です。サンプリングにおける Amen Break リスペクトみたいなもんです。[MIT Cryptoeconomics Lab](https://medium.com/mit-cryptoeconomics-lab) の記事を読みながら（全記事、自分の読書メモは [Scrapbox](https://scrapbox.io/m0t0k1ch1) に転がってますので、興味のある方はご覧ください）、そんなことを考えていたわけです。
+今後、cryptoeconomics の範疇は、その源流を知らない人たちによって氾濫していくんだろうなあと思います。HipHop みたいなもんです。別に自分は原理主義者ではないので、それを悪とは思いませんが、守破離の文脈において、源流を知ることは大切です。サンプリングにおける Amen Break リスペクトみたいなもんです。[MIT Cryptoeconomics Lab](https://medium.com/mit-cryptoeconomics-lab) の記事を読みながら（全記事、自分の読書メモは [Scrapbox](https://scrapbox.io/m1dstream-old) に転がってますので、興味のある方はご覧ください）、そんなことを考えていたわけです。
 
 まあ、源流を辿り出すとキリはない（結局は程度の問題）ですし、「守」を知らないからこそ生まれる斬新な発想もあるでしょう。自分も基本的にはミーハーです。が、こと cryptoeconomics に関しては本気で取り組んでいきたいので、「守」から向き合っていきたいと考えています。
 
