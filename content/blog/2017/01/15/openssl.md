@@ -9,7 +9,7 @@ Bitcoin 用の鍵ペアをローカルでシュッとつくりたくなって有
 
 <!--more-->
 
-調べてみると、[OpenSSL のコマンドラインツール](https://wiki.openssl.org/index.php/Command_Line_Elliptic_Curve_Operations) の中に `ecparam` と `ec`というのがあって、これで楕円曲線を扱える模様。Bitcoin が楕円曲線暗号に使用しているパラメータは [secp256k1](https://en.bitcoin.it/wiki/Secp256k1) なので、まずはこれが使えるか調べてみる。
+調べてみると、[OpenSSL のコマンドラインツール](https://wiki.openssl.org/index.php/Command_Line_Elliptic_Curve_Operations) の中に `ecparam` と `ec` というのがあって、これで楕円曲線を扱える模様。Bitcoin が楕円曲線暗号に使用しているパラメータは [secp256k1](https://en.bitcoin.it/wiki/Secp256k1) なので、まずはこれが使えるか調べてみる。
 
 ```sh
 $ openssl ecparam  -list_curves | grep secp256k1

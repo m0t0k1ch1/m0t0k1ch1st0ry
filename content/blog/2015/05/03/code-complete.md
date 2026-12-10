@@ -2,7 +2,7 @@
 authors: ['m0t0k1ch1']
 date: '2015-05-03'
 tags: ['book']
-title: 'CODE COMPLETE 上 - 第5章まで'
+title: 'CODE COMPLETE 上 - 第 5 章まで'
 ---
 
 3 月から「1 ヶ月 1 技術書読破」縛りを実施中なので、頭の整理も兼ねて自分用にメモ。

@@ -35,7 +35,7 @@ Go で [こんな感じのコード](https://github.com/m0t0k1ch1/go-rpm-sample/
 - SIGHUP・SIGTERM・SIGQUIT はハンドリングしてあげる
 - 起動時に自分の pid をファイルに吐いて、defer で削除する
 
-という感じ。後ろ2つは、後々 RPM パッケージとしてインストールして、例えば `service poyo stop` とかされたときの挙動を想定していたりする。
+という感じ。後ろ 2 つは、後々 RPM パッケージとしてインストールして、例えば `service poyo stop` とかされたときの挙動を想定していたりする。
 
 実装が終わったらクロスコンパイルする。今回は Linux - amd64 用。
 

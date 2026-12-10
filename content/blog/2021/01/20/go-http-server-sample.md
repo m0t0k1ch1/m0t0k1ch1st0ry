@@ -15,9 +15,9 @@ title: 'Go で素朴な HTTP API サーバーを書く'
 
 ちなみに、Go でこういうことをやる場合は [net/http](https://golang.org/pkg/net/http) でやりきるパターンも多いと思われますが、自分は [echo](https://github.com/labstack/echo) くらいのサポートがある方が好みなので echo を使いました。とは言え、がっつり echo に依存しまくったコードがあるわけでもないので、差し替えは容易だと思います。
 
-Gopher のみなさん、イケてない部分を見つけたら是非ご指摘願います 🙏
+Gopher のみなさん、イケてない部分を見つけたら是非ご指摘願います🙏
 
-また、実装にあたって特に参考になった記事を 3 つ挙げておきます。感謝です 🙏
+また、実装にあたって特に参考になった記事を 3 つ挙げておきます。感謝です🙏
 
 - [Standard Go Project Layout](https://github.com/golang-standards/project-layout)
 - [Organising Database Access in Go](https://www.alexedwards.net/blog/organising-database-access)

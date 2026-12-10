@@ -37,7 +37,7 @@ ignore branch 的な設定ができないと、gh-pages branch への push（dep
 
 そもそも workflow が走ってること自体がもやっとするのは変わらないけど、こけなくはなった。
 
-最終的な `wercker.yml` は以下。もっとスマートな解決策をご存知の方いらっしゃいましたら、ご教示ください 🙏
+最終的な `wercker.yml` は以下。もっとスマートな解決策をご存知の方いらっしゃいましたら、ご教示ください🙏
 
 ```yaml
 box: golang

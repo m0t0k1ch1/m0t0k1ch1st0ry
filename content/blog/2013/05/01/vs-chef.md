@@ -2,7 +2,7 @@
 authors: ['m0t0k1ch1']
 date: '2013-05-01'
 tags: ['chef', 'perl', 'ruby']
-title: 'vs Chef 第2回戦'
+title: 'vs Chef 第 2 回戦'
 ---
 
 Chef と戯れ始めてはや 1 週間。  

@@ -11,7 +11,7 @@ title: 'Unity 始めました'
 
 {{< figure src="/img/entry/unity-3d.avif" >}}
 
-## ※追記
+## ※ 追記
 
 {{< x user="shogo82148" id="485370987341307904" >}}
 

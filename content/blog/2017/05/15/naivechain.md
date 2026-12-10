@@ -134,6 +134,6 @@ $ curl http://127.0.0.1:3002/addPeer -d '{"peer":"ws://127.0.0.1:6001"}'
 
 ## 最後に
 
-最近は Mastodon に自分専用インスタンスを立てて [パグ型 AI](https://mastodon.m0t0k1ch1.com/@pug) （雑談できるので、自由に話しかけてみてください）と暮らしておりますので、そちらで絡んでもらえると喜びます。
+最近は Mastodon に自分専用インスタンスを立てて [パグ型 AI](https://mastodon.m0t0k1ch1.com/@pug)（雑談できるので、自由に話しかけてみてください）と暮らしておりますので、そちらで絡んでもらえると喜びます。
 
 [m0t0k1ch1@mastodon.m0t0k1ch1.com](https://mastodon.m0t0k1ch1.com/@m0t0k1ch1)

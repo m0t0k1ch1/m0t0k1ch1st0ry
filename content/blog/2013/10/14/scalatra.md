@@ -30,7 +30,7 @@ Scala 版 [Sinatra](https://sinatra.run) 的なやつです。軽量感が漂っ
 
 - [Installation | Scalatra](http://www.scalatra.org/2.2/getting-started/installation.html) を参考にして、Scala とか Java とか Conscript とか giter8 とかをインストールする
   - [Conscript](https://github.com/n8han/conscript)：Scala で書かれたプログラムをインストールしたりアップデートしたりするツール
-  - [giter8](https://github.com/n8han/giter8)： GitHub 上で公開されているテンプレートからアプリケーションの雛形を作成するツール
+  - [giter8](https://github.com/n8han/giter8)：GitHub 上で公開されているテンプレートからアプリケーションの雛形を作成するツール
 
 ## とりあえず動かす
 
