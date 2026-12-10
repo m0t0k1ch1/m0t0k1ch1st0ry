@@ -1,9 +1,3 @@
-{{- /*
-GIPHY の GIF を埋め込む。
-
-引数 1: GIF のページの名前。`https://giphy.com/gifs/` に続く部分で、末尾が GIF の ID になっている。
-引数 2: 幅に対する高さの割合（%）。
-*/ -}}
 {{- $name := .Get 0 -}}
 {{- $id := index (last 1 (split $name "-")) 0 -}}
 <div style="width:100%;height:0;padding-bottom:{{ .Get 1 }}%;position:relative;"><iframe src="https://giphy.com/embed/{{ $id }}" width="100%" height="100%" style="width:100%;height:100%;position:absolute" frameBorder="0" class="giphy-embed" allowFullScreen></iframe></div><p><a href="https://giphy.com/gifs/{{ $name }}">via GIPHY</a></p>
