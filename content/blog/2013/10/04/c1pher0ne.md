@@ -37,7 +37,7 @@ title: 'Twitter bot にリマインダー機能を実装してみた'
 ## どうやってやってるの？？
 
 - 瀕死状態だったさくらの VPS を復活させ、cron で「メンションを解析して保存するバッチ」と「保存したデータをツイートするバッチ」を走らせています
-- ※追記
+- ※ 追記
   - 現在は [AnyEvent::Twitter::Stream](http://search.cpan.org/~miyagawa/AnyEvent-Twitter-Stream-0.26/lib/AnyEvent/Twitter/Stream.pm) を使っています
 
 ## 珍しく告知

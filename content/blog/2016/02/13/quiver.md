@@ -27,8 +27,8 @@ Twitter のタイムラインで [こちらのエントリ](http://namaraii.com/
 
 最たる特徴は以下。
 
-- 1つの Note は複数の Cell で構成されている
-- 現状、Cell は以下の5種類
+- 1 つの Note は複数の Cell で構成されている
+- 現状、Cell は以下の 5 種類
   - Text Cell
   - Code Cell
   - Markdown Cell
@@ -49,7 +49,7 @@ Twitter のタイムラインで [こちらのエントリ](http://namaraii.com/
 
 ### コードが美しく syntax highlight される
 
-Markdown Cell のコードブロックや、Code Cell を使うと美しく syntax highlight される。theme も30種類くらいあって、素晴らしい。ちなみに、上の画像は Tomorrow Night Bright。
+Markdown Cell のコードブロックや、Code Cell を使うと美しく syntax highlight される。theme も 30 種類くらいあって、素晴らしい。ちなみに、上の画像は Tomorrow Night Bright。
 
 ### メモをカテゴライズできる
 

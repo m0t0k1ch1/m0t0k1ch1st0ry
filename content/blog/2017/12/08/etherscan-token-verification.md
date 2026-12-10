@@ -9,7 +9,7 @@ title: 'truffle で書いたコントラクトを solidity-flattener でがっ�
 
 <!--more-->
 
-## ※追記
+## ※ 追記
 
 [Hi-Ether](https://qiita.com/amachino/items/605ff76209d7193dc92c) コミュニティにて、[truffle-flattener](https://github.com/alcuadrado/truffle-flattener) の存在を教えていただきました。これを使うと、簡単にがっちゃんこしたコードを生成することができます。
 

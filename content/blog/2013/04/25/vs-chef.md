@@ -2,7 +2,7 @@
 authors: ['m0t0k1ch1']
 date: '2013-04-25'
 tags: ['chef', 'ruby']
-title: 'vs Chef 第1回戦'
+title: 'vs Chef 第 1 回戦'
 ---
 
 二流シェフ目指してがんばるぞう。

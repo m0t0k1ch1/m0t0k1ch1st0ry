@@ -23,7 +23,7 @@ title: 'ISUCON3 本戦のお題アプリを Scala に移植しました'
 - Scalatra（framework）
 - Slick（ORM）
 
-Scalatra ？ Slick ？という方は [こちらのエントリ]({{< ref "/blog/2013/11/16/scalatra.md" >}}) をご参照ください。
+Scalatra？Slick？という方は [こちらのエントリ]({{< ref "/blog/2013/11/16/scalatra.md" >}}) をご参照ください。
 
 ## ソースコード
 
@@ -112,7 +112,7 @@ def getTimeline(userId: Int, latestEntryContainer: Option[String]): List[Entry] 
 
 こういった無作法も許してくれている Scala の慈悲深さに感謝しつつ、引き続きコップ本で精進します。
 
-## ※追記
+## ※ 追記
 
 課題として挙げた `getTimeline` について、再帰を用いた書き方をご提案いただきましたので記載させていただきます。なお、GitHub にあげているソースコードもこちらに置換しています。
 

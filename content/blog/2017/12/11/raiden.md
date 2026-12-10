@@ -12,7 +12,7 @@ title: '大人の事情には目を瞑って、Raiden の ICO について考え
 
 {{< figure src="/img/entry/raiden_1.png" >}}
 
-※この記事は ICO について取り扱いますが、ICO に関する詳しい説明は省きます。ICO に関して知識の浅い方は、現状、各メディアから発行されている記事の海に飛び込むよりも、まずは [増島先生の考察](https://www.scribd.com/document/362902074/Initial-Coin-Offering-from-Japanese-legal-and-practical-perspectives) にしっかりと目を通すのがよいかと思います。
+※ この記事は ICO について取り扱いますが、ICO に関する詳しい説明は省きます。ICO に関して知識の浅い方は、現状、各メディアから発行されている記事の海に飛び込むよりも、まずは [増島先生の考察](https://www.scribd.com/document/362902074/Initial-Coin-Offering-from-Japanese-legal-and-practical-perspectives) にしっかりと目を通すのがよいかと思います。
 
 ## 0. 目次
 
@@ -172,7 +172,7 @@ Gnosis や Raiden は、この仕組みをトークンのクラウドセール�
 
 なお、Raiden のクラウドセールでは、総トークン発行量である 1 億 RDN の半分である 5,000 万 RDN が販売されました（残り半分は Raiden チームの取り分）。そのため、上図における RDN トークンの時価総額は、
 
-**総トークン販売量（5,000 万で一定） × RDN トークンの価格（時間とともに低下）**
+**総トークン販売量（5,000 万で一定）× RDN トークンの価格（時間とともに低下）**
 
 で計算されています。上記ルールを加味すると、RDN トークンの時価総額が時間とともに下がっていくことは簡単に理解できるかと思います。
 
