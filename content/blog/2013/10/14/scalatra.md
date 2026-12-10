@@ -24,7 +24,7 @@ m0t0k1ch1 のフレンドコードは 4441-9522-5868 です。
 
 Scala 版 [Sinatra](https://sinatra.run) 的なやつです。軽量感が漂ってます。
 
-先日 [Play](http://www.playframework-ja.org/) を触ってみて、個人で何かこそこそつくるのには若干重たい感じがしたので、こちらを触ってみることにしました。
+先日 [Play](http://www.playframework-ja.org) を触ってみて、個人で何かこそこそつくるのには若干重たい感じがしたので、こちらを触ってみることにしました。
 
 ## 準備
 
