@@ -178,4 +178,4 @@ $ java -jar target/scala-2.10/k1ch1-assembly-0.1.0-SNAPSHOT.jar
 
 - まとめてみると意外に簡単だったけど、何が起こってるかは全然理解していない
 - ので、もっと触っていきます
-- 次は [Slick](http://slick.typesafe.com) を組み込んでみる予定
+- 次は [Slick](https://scala-slick.org/) を組み込んでみる予定
