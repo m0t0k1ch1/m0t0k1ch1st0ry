@@ -36,7 +36,7 @@ Cassandra コンパチでスループットは 10 倍、さらに jaw dropping �
 - OS ディスク：30 GB Premium_LRS（Managed Disk）
 - データディスク：1,023 GB Premium_LRS（Managed Disk）
 
-Scylla が使用するポートに関しては [公式ドキュメント](http://www.scylladb.com/admin) に記載されているので、それを参考にして適切にネットワークセキュリティグループを設定してあげる。
+Scylla が使用するポートに関しては [公式ドキュメント](https://docs.scylladb.com/manual/stable/operating-scylla/admin.html) に記載されているので、それを参考にして適切にネットワークセキュリティグループを設定してあげる。
 
 ちなみに、VM のディスクについては、つい先日リリースされた [Managed Disk](https://azure.microsoft.com/en-us/blog/announcing-general-availability-of-managed-disks-and-larger-scale-sets) を利用している。便利。
 
