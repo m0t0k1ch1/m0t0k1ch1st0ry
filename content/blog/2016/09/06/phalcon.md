@@ -5,7 +5,7 @@ tags: ['phalcon', 'php']
 title: 'PHP 7 で multi module な Phalcon 3.0.0 を動かしてみる'
 ---
 
-[Phalcon](https://phalconphp.com) は普段から使っているけれど、まだ 3.0.0 を触ってなかったので触ってみることにした。ついでに、view として HTML を返すエンドポイント群と js から叩かれる API エンドポイント群の切り分けを意識した multi module な構成の雛形をつくってみる。
+[Phalcon](https://phalcon.io) は普段から使っているけれど、まだ 3.0.0 を触ってなかったので触ってみることにした。ついでに、view として HTML を返すエンドポイント群と js から叩かれる API エンドポイント群の切り分けを意識した multi module な構成の雛形をつくってみる。
 
 <!--more-->
 
@@ -129,7 +129,7 @@ Press Ctrl-C to quit.
 
 ## multi module な感じにする
 
-公式の [ドキュメント](https://docs.phalconphp.com/ja/latest/reference/applications.html) や [GitHub repo](https://github.com/phalcon/mvc) を参考に、えいやっと最低限な状態をつくってみる。
+公式の [ドキュメント](https://docs.phalcon.io/latest/application) や [GitHub repo](https://github.com/phalcon/mvc) を参考に、えいやっと最低限な状態をつくってみる。
 
 できあがったのがこちら。
 

@@ -11,7 +11,7 @@ title: 'はじめての Deep Learning - Keras で MLP for MNIST'
 
 ## Keras
 
-http://keras.io/ja
+https://keras.io
 
 > Keras は最小限で記述できる,モジュール構造に対応しているニューラルネットワークのライブラリです。Pythonによって記述されており、TensorflowやTheanoに対応しています。 革新的な研究、開発を行うためにはアイデアから結果まで最小限の時間で行うことが求められます。そこでKerasはより早い実装、改良を行うことを目的として開発されました。
 
