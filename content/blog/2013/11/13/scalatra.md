@@ -5,7 +5,7 @@ tags: ['scala', 'scalatra', 'slick']
 title: 'Scalatra のアクションで Int が返らなくてはまった'
 ---
 
-表題の通りです。[Scalatra](http://www.scalatra.org) で [Slick](https://scala-slick.org/) を使っててはまりました。
+表題の通りです。[Scalatra](http://www.scalatra.org) で [Slick](https://scala-slick.org) を使っててはまりました。
 
 <!--more-->
 

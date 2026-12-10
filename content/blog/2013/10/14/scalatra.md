@@ -22,7 +22,7 @@ m0t0k1ch1 のフレンドコードは 4441-9522-5868 です。
 
 > Scalatra is a simple, accessible and free web micro-framework.
 
-Scala 版 [Sinatra](https://sinatra.run/) 的なやつです。軽量感が漂ってます。
+Scala 版 [Sinatra](https://sinatra.run) 的なやつです。軽量感が漂ってます。
 
 先日 [Play](http://www.playframework-ja.org/) を触ってみて、個人で何かこそこそつくるのには若干重たい感じがしたので、こちらを触ってみることにしました。
 
@@ -178,4 +178,4 @@ $ java -jar target/scala-2.10/k1ch1-assembly-0.1.0-SNAPSHOT.jar
 
 - まとめてみると意外に簡単だったけど、何が起こってるかは全然理解していない
 - ので、もっと触っていきます
-- 次は [Slick](https://scala-slick.org/) を組み込んでみる予定
+- 次は [Slick](https://scala-slick.org) を組み込んでみる予定
