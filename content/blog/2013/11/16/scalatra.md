@@ -32,7 +32,7 @@ title: 'Scalatra + Slick + Scalate でつくるサンプルうぇっぶアプリ
 
 ### Scalate（template engine）
 
-- 公式は [こちら](https://scalate.github.io/scalate/)
+- 公式は [こちら](https://scalate.github.io/scalate)
 - Scalatra にデフォルトで組み込まれてる
 - いろんなテンプレートをサポートしてる
 - 今回は HTML に Scala を普通に埋め込んでいける感じで書ける [SSP](https://scalate.github.io/scalate/documentation/ssp-reference.html) を採用

@@ -2,9 +2,12 @@
 # ここに載せた URL へのリンクは、リンクを外して「リンク切れ」と表示し、記事の末尾に URL を並べる。
 # URL は、記事の Markdown に書かれているとおりに書く。
 # URL は、文字コードの昇順に並べる。
+- http://berkshelf.com
 - http://blog.hello-world.jp.net/?p=461
+- http://community.opscode.com/cookbooks
 - http://dev.moves-app.com
 - http://devlog.mitsugeek.net/entry/2013/03/25/mac%E3%81%ABknife-solo%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%28prepare%E3%81%BE%E3%81%A7%E7%A2%BA%E8%AA%8D%EF%BC%89
+- http://docs.opscode.com/resource.html
 - http://labor-time.k1ch1.com
 - http://namaraii.com/archives/39626
 - http://play-in-hell.com
