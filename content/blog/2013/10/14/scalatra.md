@@ -28,13 +28,13 @@ Scala 版 [Sinatra](https://sinatra.run/) 的なやつです。軽量感が漂�
 
 ## 準備
 
-- [Installation | Scalatra](https://scalatra.org/getting-started/installation.html) を参考にして、Scala とか Java とか Conscript とか giter8 とかをインストールする
+- [Installation | Scalatra](http://www.scalatra.org/2.2/getting-started/installation.html) を参考にして、Scala とか Java とか Conscript とか giter8 とかをインストールする
   - [Conscript](https://github.com/n8han/conscript)：Scala で書かれたプログラムをインストールしたりアップデートしたりするツール
   - [giter8](https://github.com/n8han/giter8)： GitHub 上で公開されているテンプレートからアプリケーションの雛形を作成するツール
 
 ## とりあえず動かす
 
-ここも [First steps | Scalatra](https://scalatra.org/getting-started/first-project.html) を見ればだいたいわかっちゃいます…が、ここからは備忘録の意味も込めてやったことを書いていきます。
+ここも [First steps | Scalatra](http://www.scalatra.org/2.2/getting-started/first-project.html) を見ればだいたいわかっちゃいます…が、ここからは備忘録の意味も込めてやったことを書いていきます。
 
 - まず g8 コマンドでアプリケーションの雛形を作成
 
@@ -42,7 +42,7 @@ Scala 版 [Sinatra](https://sinatra.run/) 的なやつです。軽量感が漂�
 $ g8 scalatra/scalatra-sbt
 ```
 
-上記のコマンドを実行するといろいろ聞かれますが、何を入力すればよいかは [First steps | Scalatra](https://scalatra.org/getting-started/first-project.html) にちゃんと書いてあります。とりあえず、今回は以下のように入力したとして話を進めます。
+上記のコマンドを実行するといろいろ聞かれますが、何を入力すればよいかは [First steps | Scalatra](http://www.scalatra.org/2.2/getting-started/first-project.html) にちゃんと書いてあります。とりあえず、今回は以下のように入力したとして話を進めます。
 
 ```txt
 organization [com.example]:       com.k1ch1
@@ -87,7 +87,7 @@ deploy できなきゃ意味ない！ってことで deploy してみます。
   - WebSocket などもサポートしている模様
   - 個人的には懐かしくてたまらない某猫氏と双璧を成す存在らしい
 
-[Standalone deployment | Deployment | Scalatra](https://scalatra.org/guides/2.3/deployment/standalone.html) を見てもいまいちよくわかりませんでしたが、[scalatra で作ったプロジェクトを stand alone で使用できるように](http://takuya71.hatenablog.com/entry/2013/06/22/180808) を見てなんとかなりました。
+[Standalone deployment | Deployment | Scalatra](http://www.scalatra.org/2.2/guides/deployment/standalone.html) を見てもいまいちよくわかりませんでしたが、[scalatra で作ったプロジェクトを stand alone で使用できるように](http://takuya71.hatenablog.com/entry/2013/06/22/180808) を見てなんとかなりました。
 
 ### JettyLauncher.scala を作成
 

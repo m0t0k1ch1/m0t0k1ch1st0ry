@@ -19,7 +19,7 @@ get("/") {
 }
 ```
 
-^ みたいな、Slick を使って insert するだけの簡単なお仕事をするアクションをブラウザから叩くと、データは挿入されるのにページのロードが全然終わらない。。[公式](https://scalatra.org/guides/2.3/persistence/slick.html) にサンプルとして載ってるレベルなのに。。つらい。
+^ みたいな、Slick を使って insert するだけの簡単なお仕事をするアクションをブラウザから叩くと、データは挿入されるのにページのロードが全然終わらない。。[公式](http://www.scalatra.org/2.2/guides/persistence/slick.html) にサンプルとして載ってるレベルなのに。。つらい。
 
 ## insert の返り値ってなんなの？？
 
@@ -28,7 +28,7 @@ get("/") {
 
 ## どういうこと？？
 
-公式の [Actions](https://scalatra.org/guides/2.3/http/actions.html) の Default behavior によると、`Int` は `Any` に該当するはずで、その `Any` はどうなるかというと、、
+公式の [Actions](http://www.scalatra.org/2.2/guides/http/actions.html) の Default behavior によると、`Int` は `Any` に該当するはずで、その `Any` はどうなるかというと、、
 
 > For any other value, if the content type is not set, it is set to text/plain. The value is converted to a string and written to the response's writer.
 

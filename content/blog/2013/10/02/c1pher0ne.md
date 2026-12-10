@@ -22,7 +22,7 @@ title: 'Twitter bot に趣深い詩を詠ませてみた'
 
 ## どうやってやってるの？？
 
-- [はなもげら API](http://truelogic.biz/hanamogera/hana-about.html) と [かな漢字変換 API](http://developer.yahoo.co.jp/webapi/jlp/jim/v1/conversion.html) をよしなに組み合わせてやってます
+- [はなもげら API](http://truelogic.biz/hanamogera/hana-about.html) と [かな漢字変換 API](https://developer.yahoo.co.jp/webapi/jlp/jim/v2/conversion.html) をよしなに組み合わせてやってます
 - [こちら](https://github.com/m0t0k1ch1/c1pher0ne/blob/master/lib/Cipherone/Model/Poem.pm) を見ていただければだいたいわかると思います
 - 全部漢字に変換すると趣がなくなったので、[Data::WeightedRoundRobin](http://search.cpan.org/~xaicron/Data-WeightedRoundRobin-0.06/lib/Data/WeightedRoundRobin.pm) を使って、かなを漢字に変換する比率を調整してます
 
