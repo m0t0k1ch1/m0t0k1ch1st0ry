@@ -129,7 +129,7 @@ Press Ctrl-C to quit.
 
 ## multi module な感じにする
 
-公式の [ドキュメント](https://docs.phalconphp.com/ja/latest/reference/applications.html) や [GitHub repo](https://github.com/phalcon/mvc) を参考に、えいやっと最低限な状態をつくってみる。
+公式の [ドキュメント](https://docs.phalcon.io/latest/application) や [GitHub repo](https://github.com/phalcon/mvc) を参考に、えいやっと最低限な状態をつくってみる。
 
 できあがったのがこちら。
 
