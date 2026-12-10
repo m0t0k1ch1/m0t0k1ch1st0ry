@@ -29,7 +29,7 @@ title: 'Cassandra 監視用の Zabbix template'
 
 ## 参考にしたもの・利用したもの
 
-JMX 経由で取得できる項目を [公式サイト](http://cassandra.apache.org/doc/latest/operating/metrics.html) で調べて、Zabbix に登録する前に [Command-line JMX Client](http://crawler.archive.org/cmdline-jmxclient) を利用して本当に値が取得できるか確かめた。
+JMX 経由で取得できる項目を [公式サイト](https://cassandra.apache.org/doc/latest/cassandra/managing/operating/metrics.html) で調べて、Zabbix に登録する前に [Command-line JMX Client](http://crawler.archive.org/cmdline-jmxclient) を利用して本当に値が取得できるか確かめた。
 
 シュッと値が欲しいときに Command-line JMX Client は便利。
 
