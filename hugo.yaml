@@ -27,6 +27,7 @@ params:
   description: Since 2013
   images:
     - img/common/cover.png
+  shortTitle: m12y
 services:
   googleAnalytics:
     id: G-P7HSR0RPPX
