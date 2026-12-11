@@ -5,5 +5,14 @@
     {{ else }}
     <p class="site-title"><a href="{{ site.Home.RelPermalink }}" aria-label="{{ .Site.Title }}">{{ .Site.Params.shortTitle }}</a></p>
     {{ end }}
+    {{ with site.Home.OutputFormats.Get "rss" }}
+    <a class="site-feed" href="{{ .RelPermalink }}" aria-label="RSS フィード">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 11a9 9 0 0 1 9 9" />
+        <path d="M4 4a16 16 0 0 1 16 16" />
+        <circle cx="5" cy="19" r="1" fill="currentColor" />
+      </svg>
+    </a>
+    {{ end }}
   </div>
 </header>
