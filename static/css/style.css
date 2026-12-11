@@ -9,20 +9,21 @@
 }
 
 /* 色は、サイトのロゴの色に合わせている。文字の色は、地と面に対するコントラスト比を 4.5 以上にする。 */
+/* light-dark() の 1 つ目がライトテーマの色、2 つ目がダークテーマの色である。どちらを使うかは、color-scheme で決まる。 */
 :root {
   color-scheme: light dark;
 
-  --color-ground: #ffffff;
-  --color-surface: #fff8f4;
-  --color-border: #ece4df;
-  --color-text: #484241;
-  --color-heading: #202020;
-  --color-muted: #6f6664;
-  --color-link: #b4472f;
+  --color-ground: light-dark(#ffffff, #181717);
+  --color-surface: light-dark(#fff8f4, #242221);
+  --color-border: light-dark(#ece4df, #3d3837);
+  --color-text: light-dark(#484241, #d8d0cc);
+  --color-heading: light-dark(#202020, #fff8f4);
+  --color-muted: light-dark(#6f6664, #a39a97);
+  --color-link: light-dark(#b4472f, #f1907a);
   --color-accent: #f1907a;
 
-  --color-code-ground: #202020;
-  --color-code-border: #202020;
+  --color-code-ground: light-dark(#202020, #242221);
+  --color-code-border: light-dark(#202020, #3d3837);
   --color-code-text: #e8e0db;
   --color-code-keyword: #f1907a;
   --color-code-name: #fff8f4;
@@ -41,19 +42,13 @@
   --space-side: 1.25rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-ground: #181717;
-    --color-surface: #242221;
-    --color-border: #3d3837;
-    --color-text: #d8d0cc;
-    --color-heading: #fff8f4;
-    --color-muted: #a39a97;
-    --color-link: #f1907a;
+/* テーマは OS の設定に従う。切り替えボタンで OS の設定と違うテーマを選んだときだけ、assets/js/theme.js が data-theme 属性を入れる。 */
+:root[data-theme="light"] {
+  color-scheme: light;
+}
 
-    --color-code-ground: #242221;
-    --color-code-border: #3d3837;
-  }
+:root[data-theme="dark"] {
+  color-scheme: dark;
 }
 
 html {
@@ -110,6 +105,8 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  /* アイコンのタップできる範囲が重ならないようにする */
+  gap: 1.5rem;
 }
 
 .site-title {
@@ -131,6 +128,7 @@ a:hover {
   text-decoration-color: var(--color-accent);
 }
 
+.site-theme,
 .site-feed {
   display: flex;
   /* タップできる範囲を広げつつ、ヘッダーの高さとアイコンの右端の位置は変えない */
@@ -139,6 +137,26 @@ a:hover {
   color: var(--color-muted);
 }
 
+.site-theme {
+  /* RSS のアイコンのすぐ左に寄せる */
+  margin-left: auto;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+/* display: flex で、hidden 属性が効かなくなるのを防ぐ。JavaScript が動かないときは、ボタンを出さない。 */
+.site-theme[hidden] {
+  display: none;
+}
+
+/* 押すと切り替わる先のテーマのアイコンを出す。 */
+.site-theme[aria-pressed="true"] .site-theme-moon,
+.site-theme[aria-pressed="false"] .site-theme-sun {
+  display: none;
+}
+
+.site-theme:hover,
 .site-feed:hover {
   color: var(--color-link);
 }
@@ -597,11 +615,15 @@ a:hover {
   height: auto;
 }
 
-/* GitHub のロゴは白か黒で表示する決まりなので、ダークモードでは黒いロゴを白に反転する。 */
+/* GitHub のロゴは白か黒で表示する決まりなので、ダークテーマでは黒いロゴを白に反転する。 */
 @media (prefers-color-scheme: dark) {
-  .content .github img {
+  :root:not([data-theme="light"]) .content .github img {
     filter: invert(1);
   }
+}
+
+:root[data-theme="dark"] .content .github img {
+  filter: invert(1);
 }
 
 .content .github a > span {

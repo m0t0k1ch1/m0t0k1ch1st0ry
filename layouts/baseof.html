@@ -26,6 +26,9 @@
     <link rel="icon" type="image/png" sizes="16x16" href="{{ "favicon-16x16.png" | relURL }}">
     <link rel="apple-touch-icon" sizes="180x180" href="{{ "apple-touch-icon.png" | relURL }}">
     <link rel="preload" href="{{ "fonts/nova-round/nova-round-latin-400-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+    {{ with resources.Get "js/theme.js" | js.Build (dict "minify" true) }}
+    <script>{{ .Content | safeJS }}</script>
+    {{ end }}
     <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
     {{ hugo.Generator }}
   </head>
