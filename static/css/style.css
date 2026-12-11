@@ -1,8 +1,4 @@
-/*
- * ヘッダーのサイト名に使うフォント。
- * Nova Round（SIL Open Font License 1.1）のファイルは、npm パッケージの @fontsource/nova-round 5.3.1 に入っているものを、変更せずに置いている。
- * ライセンスの全文は、フォントと同じディレクトリの OFL.txt にある。
- */
+/* フォントファイルは、@fontsource/nova-round 5.3.1 のものを変更せずに置いている。ライセンスは、同じディレクトリの OFL.txt にある。 */
 @font-face {
   font-family: "Nova Round";
   font-style: normal;
@@ -12,11 +8,7 @@
     format("woff2");
 }
 
-/*
- * 色、文字、幅の値は、このブロックにまとめる。
- * 色は、サイトのロゴ（線 #202020、瞳 #484241、星のふち #f1907a、星 #fff8f4、白目 #ffffff）に合わせている。
- * 文字に使う色は、地と面のどちらに置いても、コントラスト比が 4.5 以上になるようにする。
- */
+/* 色は、サイトのロゴの色に合わせている。文字の色は、地と面に対するコントラスト比を 4.5 以上にする。 */
 :root {
   color-scheme: light dark;
 
@@ -29,7 +21,6 @@
   --color-link: #b4472f;
   --color-accent: #f1907a;
 
-  /* コードブロックは、ライトモードでもダークモードでも暗い地にする。 */
   --color-code-ground: #202020;
   --color-code-border: #202020;
   --color-code-text: #e8e0db;
@@ -45,7 +36,7 @@
   --font-mono:
     SFMono-Regular, Consolas, "Liberation Mono", Menlo, Courier, monospace;
 
-  /* 本文の 1 行が、全角で 44 文字になる幅。 */
+  /* 全角 44 文字 */
   --width-content: 44rem;
   --space-side: 1.25rem;
 }
@@ -64,8 +55,6 @@
     --color-code-border: #3d3837;
   }
 }
-
-/* 土台 */
 
 html {
   -webkit-text-size-adjust: 100%;
@@ -110,8 +99,6 @@ a:hover {
   padding-inline: var(--space-side);
 }
 
-/* ヘッダーとフッター */
-
 .site-header {
   padding-block: 1.25rem;
   border-bottom: 1px solid var(--color-border);
@@ -152,8 +139,6 @@ a:hover {
   color: inherit;
 }
 
-/* ページの見出し部分（記事、タグ、著者、一覧） */
-
 .page-header {
   margin-block: 3.5rem 3rem;
 }
@@ -185,8 +170,6 @@ a:hover {
   margin-top: 1rem;
 }
 
-/* タグ */
-
 .tags {
   display: flex;
   flex-wrap: wrap;
@@ -212,8 +195,6 @@ a:hover {
   border-color: var(--color-accent);
   color: var(--color-link);
 }
-
-/* 記事の一覧 */
 
 .summary {
   padding-block: 1.5rem;
@@ -247,8 +228,6 @@ a:hover {
 .page-header + .summaries {
   border-top: 1px solid var(--color-border);
 }
-
-/* タグ一覧、著者一覧 */
 
 .terms {
   display: flex;
@@ -286,8 +265,6 @@ a:hover {
   font-size: 0.75rem;
 }
 
-/* 404 ページ */
-
 .not-found {
   padding-block: 8rem;
   text-align: center;
@@ -306,16 +283,11 @@ a:hover {
   font-family: var(--font-mono);
 }
 
-/* 広告 */
-
 .ad {
   margin-top: 4rem;
 }
 
-/*
- * 記事本文
- * 本文は Markdown から変換されるので、要素にクラスを付けられない。そのため、要素名で指定する。
- */
+/* 記事本文は Markdown から変換され、要素にクラスを付けられないので、要素名で指定する。 */
 
 .content {
   overflow-wrap: break-word;
@@ -434,7 +406,7 @@ a:hover {
   font-size: 0.875rem;
 }
 
-/* 表は、画面の幅に収まらないとき、表の中だけを横にスクロールさせる。 */
+/* 表が画面の幅に収まらないときに、表の中だけを横にスクロールさせる。 */
 .content table {
   display: block;
   width: max-content;
@@ -456,8 +428,6 @@ a:hover {
   background: var(--color-surface);
   color: var(--color-heading);
 }
-
-/* コード */
 
 .content code,
 .content pre {
@@ -498,13 +468,7 @@ a:hover {
   margin: 0;
 }
 
-/*
- * コードの色
- * Hugo は、コードのトークンにクラスを付けて出力する（markup.highlight.noClasses: false）。
- * 色相は、コーラル（キーワード、タグ、キー）、黄（型、数値、属性）、青（文字列）の 3 つに絞る。
- * 赤と緑の区別が付きにくい見え方でも、黄と青の違いと明るさの違いで見分けられる組み合わせにするためである。
- * ここで指定しないトークン（変数など）は、コードの文字の色のままにする。
- */
+/* コードの色相は、赤と緑の区別が付きにくい見え方でも見分けられるように、コーラル、黄、青の 3 つに絞る。 */
 
 .chroma .k,
 .chroma .kc,
@@ -575,19 +539,12 @@ a:hover {
   font-style: italic;
 }
 
-/* 数式 */
-
-/* 横だけをスクロールさせる。overflow-y を指定しないと、縦にもスクロールバーが出ることがある。 */
+/* overflow-y を指定しないと、縦にもスクロールバーが出ることがある。 */
 .content .math {
   padding-block: 0.25rem;
   overflow-x: auto;
   overflow-y: hidden;
 }
-
-/*
- * GitHub カード、Amazon カード
- * 面の色は使わず、地の色のまま、見出しの色の線で囲む。
- */
 
 .content .github a,
 .content .amazon a {
@@ -649,8 +606,6 @@ a:hover {
   font-weight: 400;
 }
 
-/* リンク切れ */
-
 .content .dead-link {
   color: var(--color-muted);
   text-decoration: underline dotted;
@@ -703,13 +658,9 @@ a:hover {
   overflow-wrap: anywhere;
 }
 
-/* 埋め込み */
-
 .content .twitter-tweet {
   margin-block: 0 1.5rem !important;
 }
-
-/* スマートフォン */
 
 @media (max-width: 40rem) {
   .page-header {
