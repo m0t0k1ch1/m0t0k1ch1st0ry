@@ -9,7 +9,6 @@
 }
 
 /* 色は、サイトのロゴの色に合わせている。文字の色は、地と面に対するコントラスト比を 4.5 以上にする。 */
-/* light-dark() の 1 つ目がライトテーマの色、2 つ目がダークテーマの色である。どちらを使うかは、color-scheme で決まる。 */
 :root {
   color-scheme: light dark;
 
@@ -42,7 +41,7 @@
   --space-side: 1.25rem;
 }
 
-/* テーマは OS の設定に従う。切り替えボタンで OS の設定と違うテーマを選んだときだけ、assets/js/theme.js が data-theme 属性を入れる。 */
+/* data-theme 属性は、OS の設定と違うテーマが選ばれたときに、assets/js/theme.js が入れる。 */
 :root[data-theme="light"] {
   color-scheme: light;
 }
@@ -138,22 +137,24 @@ a:hover {
 }
 
 .site-theme {
-  /* RSS のアイコンのすぐ左に寄せる */
   margin-left: auto;
   border: 0;
   background: none;
   cursor: pointer;
 }
 
-/* display: flex で、hidden 属性が効かなくなるのを防ぐ。JavaScript が動かないときは、ボタンを出さない。 */
+/* display: flex で、hidden 属性が効かなくなるのを防ぐ。 */
 .site-theme[hidden] {
   display: none;
 }
 
-/* 押すと切り替わる先のテーマのアイコンを出す。 */
-.site-theme[aria-pressed="true"] .site-theme-moon,
-.site-theme[aria-pressed="false"] .site-theme-sun {
-  display: none;
+/* 押すと切り替わる先のテーマのアイコンだけを出す。light-dark() は色にしか使えないので、出さないほうの線を透明にする。 */
+.site-theme-moon {
+  stroke: light-dark(currentColor, transparent);
+}
+
+.site-theme-sun {
+  stroke: light-dark(transparent, currentColor);
 }
 
 .site-theme:hover,
@@ -615,7 +616,7 @@ a:hover {
   height: auto;
 }
 
-/* GitHub のロゴは白か黒で表示する決まりなので、ダークテーマでは黒いロゴを白に反転する。 */
+/* GitHub のロゴは白か黒で表示する決まりなので、ダークモードでは黒いロゴを白に反転する。 */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .content .github img {
     filter: invert(1);
