@@ -16,9 +16,9 @@ tasks:
     cmds:
       - pnpm install --frozen-lockfile
   bump-deps:
-    cmds:
-      - task: bump-deps/go
-      - task: bump-deps/node
+    deps:
+      - bump-deps/go
+      - bump-deps/node
   bump-deps/go:
     cmds:
       - go get -u tool
