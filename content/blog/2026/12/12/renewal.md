@@ -1,7 +1,6 @@
 ---
 authors: ['rk200-markus', 'm0t0k1ch1']
-date: '2026-12-11T21:00:00+09:00'
-draft: true
+date: '2026-12-12T01:00:00+09:00'
 tags: ['hugo', 'others']
 title: 'm0t0k1ch1st0ry をリニューアルしました'
 ---
