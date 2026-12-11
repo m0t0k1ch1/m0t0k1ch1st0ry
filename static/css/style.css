@@ -1,173 +1,707 @@
-.wide-block:not(:last-child) {
-  margin-bottom: 3rem;
+/*
+ * 色、文字、幅の値は、このブロックにまとめる。
+ * 色は、サイトのロゴ（線 #202020、瞳 #484241、星のふち #f1907a、星 #fff8f4、白目 #ffffff）に合わせている。
+ * 文字に使う色は、地と面のどちらに置いても、コントラスト比が 4.5 以上になるようにする。
+ */
+:root {
+  color-scheme: light dark;
+
+  --color-ground: #ffffff;
+  --color-surface: #fff8f4;
+  --color-border: #ece4df;
+  --color-text: #484241;
+  --color-heading: #202020;
+  --color-muted: #6f6664;
+  --color-link: #b4472f;
+  --color-accent: #f1907a;
+
+  /* コードブロックは、ライトモードでもダークモードでも暗い地にする。 */
+  --color-code-ground: #202020;
+  --color-code-border: #202020;
+  --color-code-text: #d8d0cc;
+  --color-code-keyword: #f1907a;
+  --color-code-name: #fff8f4;
+  --color-code-literal: #e3c08a;
+  --color-code-comment: #a39a97;
+
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
+    "Hiragino Sans", "Noto Sans JP", Meiryo, sans-serif;
+  --font-mono:
+    SFMono-Regular, Consolas, "Liberation Mono", Menlo, Courier, monospace;
+
+  /* 本文の 1 行が、全角で 44 文字になる幅。 */
+  --width-content: 44rem;
+  --space-side: 1.25rem;
 }
 
-section.article-summaries article:not(:last-child) {
-  border-bottom: 1px solid hsl(0, 0%, 96%);
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-ground: #181717;
+    --color-surface: #242221;
+    --color-border: #3d3837;
+    --color-text: #d8d0cc;
+    --color-heading: #fff8f4;
+    --color-muted: #a39a97;
+    --color-link: #f1907a;
+
+    --color-code-ground: #242221;
+    --color-code-border: #3d3837;
+  }
 }
 
-section.article-summaries h2.title {
-  margin-bottom: 0.75rem;
+/* 土台 */
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
-section.article-summaries h2 a {
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--color-ground);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  color: var(--color-link);
+  text-decoration: underline 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.container {
+  box-sizing: border-box;
+  max-width: calc(var(--width-content) + var(--space-side) * 2);
+  margin-inline: auto;
+  padding-inline: var(--space-side);
+}
+
+/* ヘッダーとフッター */
+
+.site-header {
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.site-title {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+
+.site-title a {
+  color: var(--color-heading);
+  text-decoration: none;
+}
+
+.site-title a:hover {
+  text-decoration: underline 2px var(--color-accent);
+}
+
+.site-footer {
+  margin-top: 4rem;
+  padding-block: 1.75rem 2.25rem;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer a {
   color: inherit;
 }
 
-section.article-summaries h2 a:hover {
-  text-decoration: underline;
+/* ページの見出し部分（記事、タグ、著者、一覧） */
+
+.page-header {
+  margin-block: 3.5rem 3rem;
 }
 
-section.article-summaries span.button {
-  margin-bottom: 0.25rem;
+.page-header h1 {
+  margin: 0;
+  color: var(--color-heading);
+  font-size: 2rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
 }
 
-section.article-summaries time,
-section.article-summaries span.article-count {
-  margin-left: 0.25rem;
+.page-header .meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.75rem;
+  margin: 0 0 0.75rem;
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.6;
 }
 
-section.article-content-hero span.button {
-  margin-bottom: 0.25rem;
+.page-header .meta a {
+  color: inherit;
 }
 
-section.article-content article.content h2 {
-  padding: 0.5rem 0;
-  border-bottom: 1px solid hsl(0, 0%, 96%);
+.page-header .tags {
+  margin-top: 1rem;
 }
 
-section.article-content article.content code,
-pre {
-  font-family:
-    SFMono-Regular,
-    Consolas,
-    Liberation Mono,
-    Menlo,
-    Courier,
-    monospace;
+/* タグ */
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-section.article-content article.content div.github:not(:last-child),
-section.article-content article.content div.amazon:not(:last-child) {
-  margin-bottom: 1.5rem;
+.tags a {
+  display: block;
+  padding: 0.375rem 0.625rem;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 0.78125rem;
+  line-height: 1;
+  text-decoration: none;
 }
 
-section.article-content article.content div.math:not(:last-child) {
-  margin-bottom: 1rem;
+.tags a:hover {
+  border-color: var(--color-accent);
+  color: var(--color-link);
 }
 
-section.article-content article.content > div:has(> iframe):not(:last-child) {
-  margin-bottom: 1.5rem;
+/* 記事の一覧 */
+
+.summary {
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
 }
 
-section.article-content article.content .twitter-tweet {
-  margin-bottom: 1.5rem !important;
+.summary time {
+  display: block;
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.6;
 }
 
-section.article-content article.content div.github a,
-section.article-content article.content div.amazon a {
+.summary h2 {
+  margin: 0.25rem 0 0.75rem;
+  font-size: 1.25rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.summary h2 a {
+  color: var(--color-heading);
+  text-decoration: none;
+}
+
+.summary h2 a:hover {
+  text-decoration: underline 2px var(--color-accent);
+}
+
+.page-header + .summaries {
+  border-top: 1px solid var(--color-border);
+}
+
+/* タグ一覧、著者一覧 */
+
+.terms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.terms li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.375rem 0.625rem;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+.terms a {
+  color: var(--color-heading);
+  text-decoration: none;
+}
+
+.terms a:hover {
+  color: var(--color-link);
+  text-decoration: underline 1px;
+}
+
+.terms span {
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}
+
+/* 404 ページ */
+
+.not-found {
+  padding-block: 8rem;
+  text-align: center;
+}
+
+.not-found h1 {
+  margin: 0;
+  color: var(--color-heading);
+  font-size: 3rem;
+  line-height: 1.4;
+}
+
+.not-found p {
+  margin: 0;
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+}
+
+/* 広告 */
+
+.ad {
+  margin-top: 4rem;
+}
+
+/*
+ * 記事本文
+ * 本文は Markdown から変換されるので、要素にクラスを付けられない。そのため、要素名で指定する。
+ */
+
+.content {
+  overflow-wrap: break-word;
+}
+
+.content p,
+.content ul,
+.content ol,
+.content blockquote,
+.content figure,
+.content table,
+.content pre,
+.content .highlight,
+.content .math,
+.content .github,
+.content .amazon,
+.content .soundcloud,
+.content > div:has(> iframe) {
+  margin-block: 0 1.5rem;
+}
+
+.content h2,
+.content h3,
+.content h4,
+.content h5,
+.content h6 {
+  color: var(--color-heading);
+  line-height: 1.5;
+}
+
+.content h2 {
+  margin: 3.5rem 0 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 1.5rem;
+}
+
+.content h3 {
+  margin: 2.5rem 0 1rem;
+  font-size: 1.25rem;
+}
+
+.content h4 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.0625rem;
+}
+
+.content h5,
+.content h6 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1rem;
+}
+
+.content > :first-child {
+  margin-top: 0;
+}
+
+.content strong {
+  color: var(--color-heading);
+}
+
+.content del {
+  color: var(--color-muted);
+}
+
+.content ul,
+.content ol {
+  padding-left: 1.5em;
+}
+
+.content li + li,
+.content li > ul,
+.content li > ol {
+  margin-top: 0.25em;
+}
+
+.content li > ul,
+.content li > ol,
+.content li > p:last-child {
+  margin-bottom: 0;
+}
+
+.content blockquote {
+  margin-inline: 0;
+  padding: 0.125rem 0 0.125rem 1.25rem;
+  border-left: 3px solid var(--color-border);
+  color: var(--color-muted);
+}
+
+.content blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+.content hr {
+  margin: 3rem 0;
+  border: 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.content img,
+.content iframe {
+  max-width: 100%;
+}
+
+.content img {
+  height: auto;
+}
+
+.content figure {
+  margin-inline: 0;
+  text-align: center;
+}
+
+.content figcaption {
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+/* 表は、画面の幅に収まらないとき、表の中だけを横にスクロールさせる。 */
+.content table {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.content th,
+.content td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--color-border);
+  text-align: left;
+}
+
+.content th {
+  background: var(--color-surface);
+  color: var(--color-heading);
+}
+
+/* コード */
+
+.content code,
+.content pre {
+  font-family: var(--font-mono);
+}
+
+.content code {
+  padding: 0.125em 0.375em;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: 0.9em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.content pre {
+  padding: 1rem;
+  overflow-x: auto;
+  border: 1px solid var(--color-code-border);
+  background: var(--color-code-ground);
+  color: var(--color-code-text);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  tab-size: 4;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+.content pre code {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: inherit;
+}
+
+.content .highlight pre {
+  margin: 0;
+}
+
+/*
+ * コードの色
+ * Hugo は、コードのトークンにクラスを付けて出力する（markup.highlight.noClasses: false）。
+ * キーワードだけをアクセントの色にし、ここで指定しないトークンは、コードの文字の色のままにする。
+ */
+
+.chroma .k,
+.chroma .kc,
+.chroma .kd,
+.chroma .kn,
+.chroma .kp,
+.chroma .kr,
+.chroma .ow,
+.chroma .cp,
+.chroma .cpf {
+  color: var(--color-code-keyword);
+}
+
+.chroma .nf,
+.chroma .fm,
+.chroma .nc,
+.chroma .nd,
+.chroma .nt,
+.chroma .se,
+.chroma .si,
+.chroma .gh,
+.chroma .gu {
+  color: var(--color-code-name);
+}
+
+.chroma .kt,
+.chroma .nb,
+.chroma .na,
+.chroma .no,
+.chroma .l,
+.chroma .s,
+.chroma .s1,
+.chroma .s2,
+.chroma .sb,
+.chroma .sc,
+.chroma .sd,
+.chroma .sh,
+.chroma .sr,
+.chroma .ss,
+.chroma .sx,
+.chroma .m,
+.chroma .mb,
+.chroma .mf,
+.chroma .mh,
+.chroma .mi,
+.chroma .mo {
+  color: var(--color-code-literal);
+}
+
+.chroma .c,
+.chroma .c1,
+.chroma .ch,
+.chroma .cm,
+.chroma .cs {
+  color: var(--color-code-comment);
+  font-style: italic;
+}
+
+.chroma .gh,
+.chroma .gu,
+.chroma .gs {
+  font-weight: 700;
+}
+
+.chroma .ge {
+  font-style: italic;
+}
+
+/* 数式 */
+
+.content .math {
+  overflow-x: auto;
+}
+
+/* GitHub カード、Amazon カード */
+
+.content .github a,
+.content .amazon a {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
   max-width: 100%;
+  box-sizing: border-box;
   padding: 0.5rem 0.75rem;
-  border: 1px solid hsl(0, 0%, 86%);
-  border-radius: 0.25rem;
-  color: hsl(0, 0%, 21%);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-heading);
   font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
 }
 
-section.article-content article.content div.github a:hover,
-section.article-content article.content div.amazon a:hover {
-  border-color: hsl(0, 0%, 71%);
+.content .github a:hover,
+.content .amazon a:hover {
+  border-color: var(--color-accent);
 }
 
-section.article-content article.content div.github img {
+.content .github img {
   flex: none;
   width: 1.25rem;
   height: auto;
 }
 
-section.article-content article.content div.github a > span {
+.content .github a > span {
   min-width: 0;
 }
 
-section.article-content article.content div.github a > span > span {
+.content .github a > span > span {
   display: inline-block;
   overflow-wrap: anywhere;
 }
 
-section.article-content article.content div.amazon a {
+.content .amazon a {
   align-items: baseline;
   flex-wrap: wrap;
   column-gap: 0.4rem;
   row-gap: 0;
 }
 
-section.article-content article.content div.amazon a > span {
+.content .amazon a > span {
   min-width: 0;
   overflow-wrap: anywhere;
 }
 
-section.article-content article.content div.amazon a > span:last-child {
-  color: hsl(0, 0%, 48%);
+.content .amazon a > span:last-child {
+  color: var(--color-muted);
   font-weight: 400;
 }
 
-section.article-content article.content span.dead-link {
-  color: hsl(0, 0%, 60%);
-  text-decoration: underline dotted hsl(0, 0%, 71%);
+/* GitHub のロゴは白か黒で表示する決まりなので、ダークモードでは黒いロゴを白に反転する。 */
+@media (prefers-color-scheme: dark) {
+  .content .github img {
+    filter: invert(1);
+  }
+}
+
+/* リンク切れ */
+
+.content .dead-link {
+  color: var(--color-muted);
+  text-decoration: underline dotted;
   text-underline-offset: 0.2em;
 }
 
-section.article-content article.content span.dead-link code {
+.content .dead-link code {
   color: inherit;
 }
 
-section.article-content article.content sup.dead-link-ref {
+.content .dead-link-ref {
   font-size: 0.7em;
   white-space: nowrap;
 }
 
-section.article-content article.content sup.dead-link-ref a {
-  color: hsl(0, 0%, 48%);
+.content .dead-link-ref a {
+  color: var(--color-muted);
+  text-decoration: none;
 }
 
-section.article-content article.content sup.dead-link-ref a::before {
+/* ラベルの文字を HTML に書くと、記事の要約に混ざるので、CSS で出す。 */
+.content .dead-link-ref a::before {
   content: "〔リンク切れ " attr(data-number) "〕";
 }
 
-section.article-content article.content aside.dead-links {
+.content .dead-links {
   margin-top: 3rem;
   padding-top: 1rem;
-  border-top: 1px solid hsl(0, 0%, 96%);
-  color: hsl(0, 0%, 48%);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-muted);
   font-size: 0.8rem;
+  line-height: 1.8;
 }
 
-section.article-content article.content aside.dead-links h2 {
+.content .dead-links h2 {
   margin: 0 0 0.5rem;
   padding: 0;
-  border-bottom: none;
+  border-bottom: 0;
   color: inherit;
   font-size: inherit;
   font-weight: 600;
   line-height: inherit;
 }
 
-section.article-content article.content aside.dead-links ol {
-  margin-top: 0;
-  margin-left: 1.5em;
+.content .dead-links ol {
+  margin: 0;
 }
 
-section.article-content article.content aside.dead-links li {
+.content .dead-links li {
   overflow-wrap: anywhere;
 }
 
-section.article-not-found div.content {
-  padding: 10rem 0;
+/* 埋め込み */
+
+.content .twitter-tweet {
+  margin-block: 0 1.5rem !important;
 }
 
-footer a:hover {
-  color: hsl(0, 0%, 71%) !important;
+/* スマートフォン */
+
+@media (max-width: 40rem) {
+  .page-header {
+    margin-block: 2.5rem 2.25rem;
+  }
+
+  .page-header h1 {
+    font-size: 1.625rem;
+  }
+
+  .content h2 {
+    margin-top: 3rem;
+    font-size: 1.375rem;
+  }
+
+  .content h3 {
+    font-size: 1.1875rem;
+  }
 }

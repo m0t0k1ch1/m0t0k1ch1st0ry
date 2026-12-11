@@ -7,65 +7,35 @@
 {{ if not $authors }}
 {{ errorf "%s: authors must not be empty" .File.Path }}
 {{ end }}
-<section class="article-content-hero hero">
-  <div class="hero-body">
-    <div class="container has-text-centered">
-      <div class="wide-block">
-        <h1 class="title">
-          {{ .Title }}
-        </h1>
-      </div>
-      {{ with .Params.tags }}
-      <div class="block has-text-centered">
-        {{ range . }}
-        <a href="{{ "tags" | absURL }}/{{ . | urlize }}">
-          <span class="button is-small is-light">
-            #{{ . }}
-          </span>
-        </a>
-        {{ end }}
-      </div>
-      {{ end }}
+<article class="container">
+  <header class="page-header">
+    <p class="meta">
       {{ with .Date }}
-      <div class="block">
-        <time class="is-size-6 has-text-grey-light">
-          {{ .Format "January 2, 2006" }}
-        </time>
-      </div>
+      <time datetime="{{ .Format "2006-01-02" }}">{{ .Format "January 2, 2006" }}</time>
       {{ end }}
-      <div class="block is-size-6 has-text-grey-light">
+      <span>
         by
         {{- range $i, $author := $authors }}
         {{- if $i }},{{ end }}
-        <a href="{{ $author.Permalink }}" class="has-text-grey-light">{{ $author.LinkTitle }}</a>
+        <a href="{{ $author.RelPermalink }}">{{ $author.LinkTitle }}</a>
         {{- end }}
-      </div>
-    </div>
+      </span>
+    </p>
+    <h1>{{ .Title }}</h1>
+    {{ partial "tags.html" . }}
+  </header>
+  <div class="content">
+    {{ .Content }}
+    {{ with .Store.Get "deadLinks" }}
+    <aside class="dead-links">
+      <h2>リンク切れ</h2>
+      <ol>
+        {{ range $i, $url := . }}
+        <li id="dead-link-{{ add $i 1 }}">{{ $url }}</li>
+        {{ end }}
+      </ol>
+    </aside>
+    {{ end }}
   </div>
-</section>
-<section class="article-content section">
-  <div class="container">
-    <div class="tile is-ancestor">
-      <div class="tile is-2 is-vertical">
-      </div>
-      <div class="tile is-8 is-vertical">
-        <article class="content">
-          {{ .Content }}
-          {{ with .Store.Get "deadLinks" }}
-          <aside class="dead-links">
-            <h2>リンク切れ</h2>
-            <ol>
-              {{ range $i, $url := . }}
-              <li id="dead-link-{{ add $i 1 }}">{{ $url }}</li>
-              {{ end }}
-            </ol>
-          </aside>
-          {{ end }}
-        </article>
-      </div>
-      <div class="tile is-2 is-vertical">
-      </div>
-    </div>
-  </div>
-</section>
+</article>
 {{ end }}
