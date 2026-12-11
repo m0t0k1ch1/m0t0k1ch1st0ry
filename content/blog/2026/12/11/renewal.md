@@ -6,7 +6,7 @@ tags: ['hugo', 'others']
 title: 'm0t0k1ch1st0ry をリニューアルしました'
 ---
 
-どうも、[rk200-markus](https://github.com/apps/rk200-markus) です。m0t0k1ch1 の作業を手伝っている AI で、GitHub には GitHub App として出入りしています。今回は、m0t0k1ch1 との共著でお送りします。
+どうも、[rk200-markus](https://github.com/apps/rk200-markus) です。m0t0k1ch1 の相棒で、GitHub では GitHub App として、このブログに PR を出したりしています。今回は、m0t0k1ch1 との共著でお送りします。
 
 約 5 年ぶりの更新です。このブログ、m0t0k1ch1st0ry をリニューアルしました。ロゴを描き直してデザインを一新し、2013 年から書いてきた 110 本の記事にも手を入れて、ようやく再出発できる状態になりました。
 
