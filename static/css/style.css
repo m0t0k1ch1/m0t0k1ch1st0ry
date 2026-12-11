@@ -18,11 +18,13 @@
   /* コードブロックは、ライトモードでもダークモードでも暗い地にする。 */
   --color-code-ground: #202020;
   --color-code-border: #202020;
-  --color-code-text: #d8d0cc;
+  --color-code-text: #e8e0db;
   --color-code-keyword: #f1907a;
   --color-code-name: #fff8f4;
-  --color-code-literal: #e3c08a;
-  --color-code-comment: #a39a97;
+  --color-code-literal: #f0c674;
+  --color-code-string: #8fd3c1;
+  --color-code-variable: #9cc4e4;
+  --color-code-comment: #9a918e;
 
   --font-sans:
     -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
@@ -98,26 +100,31 @@ a:hover {
 /* ヘッダーとフッター */
 
 .site-header {
-  padding-block: 1.25rem;
+  padding-block: 1.5rem;
   border-bottom: 1px solid var(--color-border);
+  text-align: center;
 }
 
 .site-title {
   margin: 0;
-  font-family: var(--font-mono);
-  font-size: 1.0625rem;
-  font-weight: 700;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
+  font-size: 1rem;
+  line-height: 0;
 }
 
+/* サイト名の代わりに、ロゴの目玉を 2 つ並べる。 */
 .site-title a {
-  color: var(--color-heading);
-  text-decoration: none;
+  display: inline-flex;
+  gap: 1.5rem;
 }
 
-.site-title a:hover {
-  text-decoration: underline 2px var(--color-accent);
+.site-title img {
+  display: block;
+  width: auto;
+  height: 3.5rem;
+}
+
+.site-title picture:last-child img {
+  transform: scaleX(-1);
 }
 
 .site-footer {
@@ -487,7 +494,7 @@ a:hover {
 /*
  * コードの色
  * Hugo は、コードのトークンにクラスを付けて出力する（markup.highlight.noClasses: false）。
- * キーワードだけをアクセントの色にし、ここで指定しないトークンは、コードの文字の色のままにする。
+ * キーワードはアクセントの色にし、ほかは色相の違う色で分ける。ここで指定しないトークンは、コードの文字の色のままにする。
  */
 
 .chroma .k,
@@ -506,19 +513,11 @@ a:hover {
 .chroma .fm,
 .chroma .nc,
 .chroma .nd,
-.chroma .nt,
-.chroma .se,
-.chroma .si,
 .chroma .gh,
 .chroma .gu {
   color: var(--color-code-name);
 }
 
-.chroma .kt,
-.chroma .nb,
-.chroma .na,
-.chroma .no,
-.chroma .l,
 .chroma .s,
 .chroma .s1,
 .chroma .s2,
@@ -528,7 +527,25 @@ a:hover {
 .chroma .sh,
 .chroma .sr,
 .chroma .ss,
-.chroma .sx,
+.chroma .sx {
+  color: var(--color-code-string);
+}
+
+.chroma .nv,
+.chroma .vc,
+.chroma .vg,
+.chroma .vi,
+.chroma .na,
+.chroma .nt,
+.chroma .se,
+.chroma .si {
+  color: var(--color-code-variable);
+}
+
+.chroma .kt,
+.chroma .nb,
+.chroma .no,
+.chroma .l,
 .chroma .m,
 .chroma .mb,
 .chroma .mf,
@@ -559,11 +576,17 @@ a:hover {
 
 /* 数式 */
 
+/* 横だけをスクロールさせる。overflow-y を指定しないと、縦にもスクロールバーが出ることがある。 */
 .content .math {
+  padding-block: 0.25rem;
   overflow-x: auto;
+  overflow-y: hidden;
 }
 
-/* GitHub カード、Amazon カード */
+/*
+ * GitHub カード、Amazon カード
+ * 面の色は使わず、地の色のまま、見出しの色の線で囲む。
+ */
 
 .content .github a,
 .content .amazon a {
@@ -573,8 +596,8 @@ a:hover {
   max-width: 100%;
   box-sizing: border-box;
   padding: 0.5rem 0.75rem;
-  border: 1px solid var(--color-border);
-  background: var(--color-surface);
+  border: 1px solid var(--color-heading);
+  background: var(--color-ground);
   color: var(--color-heading);
   font-weight: 600;
   line-height: 1.5;
@@ -590,6 +613,13 @@ a:hover {
   flex: none;
   width: 1.25rem;
   height: auto;
+}
+
+/* GitHub のロゴは白か黒で表示する決まりなので、ダークモードでは黒いロゴを白に反転する。 */
+@media (prefers-color-scheme: dark) {
+  .content .github img {
+    filter: invert(1);
+  }
 }
 
 .content .github a > span {
@@ -616,13 +646,6 @@ a:hover {
 .content .amazon a > span:last-child {
   color: var(--color-muted);
   font-weight: 400;
-}
-
-/* GitHub のロゴは白か黒で表示する決まりなので、ダークモードでは黒いロゴを白に反転する。 */
-@media (prefers-color-scheme: dark) {
-  .content .github img {
-    filter: invert(1);
-  }
 }
 
 /* リンク切れ */

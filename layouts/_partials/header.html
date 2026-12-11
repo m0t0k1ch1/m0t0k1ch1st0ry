@@ -1,9 +1,9 @@
 <header class="site-header">
   <div class="container">
     {{ if .IsHome }}
-    <h1 class="site-title"><a href="{{ site.Home.RelPermalink }}">{{ .Site.Title }}</a></h1>
+    <h1 class="site-title">{{ partial "eyes.html" . }}</h1>
     {{ else }}
-    <p class="site-title"><a href="{{ site.Home.RelPermalink }}">{{ .Site.Title }}</a></p>
+    <p class="site-title">{{ partial "eyes.html" . }}</p>
     {{ end }}
   </div>
 </header>

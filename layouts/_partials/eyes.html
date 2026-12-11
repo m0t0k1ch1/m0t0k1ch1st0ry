@@ -1,0 +1,9 @@
+{{- /* サイトのロゴの目玉を、左右に 2 つ並べる。右の目玉は、CSS で左右を反転する。リンクの名前は、左の画像の alt で伝える。 */ -}}
+<a href="{{ site.Home.RelPermalink }}">
+  {{- range $i, $alt := slice site.Title "" }}
+  <picture>
+    <source srcset="{{ "img/common/eye-dark.png" | relURL }}" media="(prefers-color-scheme: dark)">
+    <img src="{{ "img/common/eye.png" | relURL }}" width="60" height="56" alt="{{ $alt }}">
+  </picture>
+  {{- end }}
+</a>
