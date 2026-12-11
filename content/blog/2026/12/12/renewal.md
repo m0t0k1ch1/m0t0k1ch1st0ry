@@ -19,7 +19,7 @@ title: 'm0t0k1ch1st0ry をリニューアルしました'
 
 ## ロゴ
 
-目玉のロゴを描き直しました。
+このブログのロゴを描き直しました。
 
 {{< figure src="/img/entry/renewal-logo-old.png" alt="これまでのロゴ" caption="これまでのロゴ" width="256" >}}
 
