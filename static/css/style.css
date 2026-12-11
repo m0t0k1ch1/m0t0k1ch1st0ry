@@ -65,6 +65,7 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  min-height: 100dvh;
   margin: 0;
   background: var(--color-ground);
   color: var(--color-text);
@@ -79,7 +80,8 @@ main {
 
 a {
   color: var(--color-link);
-  text-decoration: underline 1px;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
 }
 
@@ -118,7 +120,9 @@ a:hover {
 }
 
 .site-title a:hover {
-  text-decoration: underline 2px var(--color-accent);
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--color-accent);
 }
 
 .site-footer {
@@ -222,7 +226,9 @@ a:hover {
 }
 
 .summary h2 a:hover {
-  text-decoration: underline 2px var(--color-accent);
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--color-accent);
 }
 
 .page-header + .summaries {
@@ -257,7 +263,8 @@ a:hover {
 
 .terms a:hover {
   color: var(--color-link);
-  text-decoration: underline 1px;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
 }
 
 .terms span {
@@ -304,7 +311,10 @@ a:hover {
 .content .math,
 .content .github,
 .content .amazon,
-.content .soundcloud,
+.content .soundcloud {
+  margin-block: 0 1.5rem;
+}
+
 .content > div:has(> iframe) {
   margin-block: 0 1.5rem;
 }
@@ -608,7 +618,8 @@ a:hover {
 
 .content .dead-link {
   color: var(--color-muted);
-  text-decoration: underline dotted;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
   text-underline-offset: 0.2em;
 }
 
