@@ -15,6 +15,10 @@
   --color-link: #b4472f;
   --color-accent: #f1907a;
 
+  /* ヘッダーのロゴは黒い線で描かれているので、ヘッダーの地は、ダークモードでも明るい色にする。 */
+  --color-header-ground: #ffffff;
+  --color-header-border: #ece4df;
+
   /* コードブロックは、ライトモードでもダークモードでも暗い地にする。 */
   --color-code-ground: #202020;
   --color-code-border: #202020;
@@ -46,6 +50,9 @@
     --color-heading: #fff8f4;
     --color-muted: #a39a97;
     --color-link: #f1907a;
+
+    --color-header-ground: #d8d0cc;
+    --color-header-border: #d8d0cc;
 
     --color-code-ground: #242221;
     --color-code-border: #3d3837;
@@ -101,7 +108,8 @@ a:hover {
 
 .site-header {
   padding-block: 1.5rem;
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-header-border);
+  background: var(--color-header-ground);
   text-align: center;
 }
 
@@ -114,7 +122,7 @@ a:hover {
 /* サイト名の代わりに、ロゴの目玉を 2 つ並べる。 */
 .site-title a {
   display: inline-flex;
-  gap: 1.5rem;
+  gap: 3rem;
 }
 
 .site-title img {
@@ -123,7 +131,7 @@ a:hover {
   height: 3.5rem;
 }
 
-.site-title picture:last-child img {
+.site-title img:last-child {
   transform: scaleX(-1);
 }
 
