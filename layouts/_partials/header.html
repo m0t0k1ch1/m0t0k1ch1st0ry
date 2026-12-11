@@ -5,6 +5,15 @@
     {{ else }}
     <p class="site-title"><a href="{{ site.Home.RelPermalink }}" aria-label="{{ .Site.Title }}">{{ .Site.Params.shortTitle }}</a></p>
     {{ end }}
+    <button class="site-theme" type="button" aria-label="テーマを切り替える" hidden>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path class="site-theme-moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z" />
+        <g class="site-theme-sun">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v1.5M12 20.5V22M2 12h1.5M20.5 12H22M4.93 4.93 6 6M18 18l1.07 1.07M4.93 19.07 6 18M18 6l1.07-1.07" />
+        </g>
+      </svg>
+    </button>
     {{ with site.Home.OutputFormats.Get "rss" }}
     <a class="site-feed" href="{{ .RelPermalink }}" aria-label="RSS フィード">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
