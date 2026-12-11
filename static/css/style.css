@@ -290,10 +290,6 @@ a:hover {
   font-family: var(--font-mono);
 }
 
-.ad {
-  margin-top: 4rem;
-}
-
 /* 記事本文は Markdown から変換され、要素にクラスを付けられないので、要素名で指定する。 */
 
 .content {
