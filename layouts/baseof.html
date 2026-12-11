@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
     <title>{{ block "title" . }}{{ .Site.Title }}{{ end }}</title>
     {{ with or .Description .Summary site.Params.description | plainify | htmlUnescape }}
     <meta name="description" content="{{ trim . "\n\r\t " }}">
@@ -20,19 +21,20 @@
     {{ end }}
     {{ partial "opengraph.html" . }}
     {{ partial "twitter_cards.html" . }}
-    <link rel="icon" type="image/png" sizes="48x48" href="{{ "favicon-48x48.png" | absURL }}">
-    <link rel="icon" type="image/png" sizes="32x32" href="{{ "favicon-32x32.png" | absURL }}">
-    <link rel="icon" type="image/png" sizes="16x16" href="{{ "favicon-16x16.png" | absURL }}">
-    <link rel="apple-touch-icon" sizes="180x180" href="{{ "apple-touch-icon.png" | absURL }}">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.8.2/css/bulma.min.css">
-    <link rel="stylesheet" href="{{ "css/style.css" | absURL }}">
-    <link rel="stylesheet" href="{{ "css/custom.css" | absURL }}">
+    <link rel="icon" type="image/png" sizes="48x48" href="{{ "favicon-48x48.png" | relURL }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ "favicon-32x32.png" | relURL }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ "favicon-16x16.png" | relURL }}">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ "apple-touch-icon.png" | relURL }}">
+    <link rel="preload" href="{{ "fonts/nova-round/nova-round-latin-400-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
     {{ hugo.Generator }}
   </head>
   <body>
     {{ partial "google_analytics.html" . }}
     {{ partial "header.html" . }}
-    {{ block "main" . }}{{ end }}
+    <main>
+      {{ block "main" . }}{{ end }}
+    </main>
     {{ partial "ad.html" . }}
     {{ partial "footer.html" . }}
   </body>

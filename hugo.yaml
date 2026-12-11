@@ -19,7 +19,7 @@ markup:
             - - \(
               - \)
   highlight:
-    style: rrt
+    noClasses: false
 module:
   hugoVersion:
     min: 0.158.0
@@ -27,6 +27,7 @@ params:
   description: Since 2013
   images:
     - img/common/cover.png
+  shortTitle: m12y
 services:
   googleAnalytics:
     id: G-P7HSR0RPPX
