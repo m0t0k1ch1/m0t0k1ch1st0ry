@@ -1,4 +1,18 @@
 /*
+ * ヘッダーのサイト名に使うフォント。
+ * Nova Round（SIL Open Font License 1.1）のファイルは、npm パッケージの @fontsource/nova-round 5.3.1 に入っているものを、変更せずに置いている。
+ * ライセンスの全文は、フォントと同じディレクトリの OFL.txt にある。
+ */
+@font-face {
+  font-family: "Nova Round";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/nova-round/nova-round-latin-400-normal.woff2")
+    format("woff2");
+}
+
+/*
  * 色、文字、幅の値は、このブロックにまとめる。
  * 色は、サイトのロゴ（線 #202020、瞳 #484241、星のふち #f1907a、星 #fff8f4、白目 #ffffff）に合わせている。
  * 文字に使う色は、地と面のどちらに置いても、コントラスト比が 4.5 以上になるようにする。
@@ -105,9 +119,9 @@ a:hover {
 
 .site-title {
   margin: 0;
-  font-family: var(--font-mono);
-  font-size: 1.5rem;
-  font-weight: 700;
+  font-family: "Nova Round", var(--font-mono);
+  font-size: 1.75rem;
+  font-weight: 400;
   line-height: 1.25;
 }
 
