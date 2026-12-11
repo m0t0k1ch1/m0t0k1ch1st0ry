@@ -1,8 +1,8 @@
 version: "3"
 vars:
-  HUGO: '{{ .HUGO | default "go tool hugo" }}'
+  HUGO: '{{ .HUGO | default "go -C _tools tool hugo --source .." }}'
   HUGO_VERSION_IN_GO_MOD:
-    sh: awk '$1 == "github.com/gohugoio/hugo" { print $2 }' go.mod
+    sh: awk '$1 == "github.com/gohugoio/hugo" { print $2 }' _tools/go.mod
 tasks:
   deps:
     deps:
@@ -10,14 +10,14 @@ tasks:
       - deps/node
   deps/go:
     cmds:
-      - go mod download
-      - go mod verify
+      - go -C _tools mod download
+      - go -C _tools mod verify
   deps/node:
     cmds:
       - pnpm install --frozen-lockfile
   lint:
     cmds:
-      - go mod tidy -diff
+      - go -C _tools mod tidy -diff
       - pnpm exec prettier --check .
   fmt:
     cmds:
@@ -32,7 +32,7 @@ tasks:
           {{ .HUGO }} version > /dev/null 2>&1
         msg: '"{{ .HUGO }}" is not available.'
       - sh: echo "{{ .HUGO_VERSION_IN_USE }}" | grep -Eq "^{{ .HUGO_VERSION_IN_GO_MOD }}([-+]|$)"
-        msg: The version of "{{ .HUGO }}" is {{ .HUGO_VERSION_IN_USE }}, which does not match {{ .HUGO_VERSION_IN_GO_MOD }} in go.mod.
+        msg: The version of "{{ .HUGO }}" is {{ .HUGO_VERSION_IN_USE }}, which does not match {{ .HUGO_VERSION_IN_GO_MOD }} in _tools/go.mod.
     cmds:
       - |-
         {{ .HUGO }} build --gc --minify --cleanDestinationDir
