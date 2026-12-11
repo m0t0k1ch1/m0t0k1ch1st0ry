@@ -15,6 +15,17 @@ tasks:
   deps/node:
     cmds:
       - pnpm install --frozen-lockfile
+  bump-deps:
+    deps:
+      - bump-deps/go
+      - bump-deps/node
+  bump-deps/go:
+    cmds:
+      - go get -u tool
+      - go mod tidy
+  bump-deps/node:
+    cmds:
+      - pnpm update --latest
   lint:
     cmds:
       - go mod tidy -diff

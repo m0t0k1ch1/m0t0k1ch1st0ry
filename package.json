@@ -1,8 +1,8 @@
 {
   "private": true,
   "devDependencies": {
-    "@go-task/cli": "3.54.0",
-    "prettier": "3.10.1"
+    "@go-task/cli": "3.55.0",
+    "prettier": "3.10.2"
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.29.0"
 }
