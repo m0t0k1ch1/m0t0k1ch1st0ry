@@ -4,6 +4,8 @@ go 1.27.0
 
 toolchain go1.27.5
 
+tool github.com/gohugoio/hugo
+
 require (
 	cel.dev/expr v0.27.0 // indirect
 	cloud.google.com/go v0.123.0 // indirect
@@ -186,5 +188,3 @@ require (
 	howett.net/plist v1.0.1 // indirect
 	software.sslmate.com/src/go-pkcs12 v0.8.0 // indirect
 )
-
-tool github.com/gohugoio/hugo
