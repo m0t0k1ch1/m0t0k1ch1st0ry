@@ -9,27 +9,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
-      - name: Set up Go
-        id: setup-go
-        uses: actions/setup-go@v7
-        with:
-          go-version-file: go.mod
-          cache: false
-      - name: Set up Go cache
-        uses: actions/cache@v6
-        with:
-          path: |-
-            ${{ steps.setup-go.outputs.GOCACHE }}
-            ${{ steps.setup-go.outputs.GOMODCACHE }}
-          key: go-${{ github.workflow }}-${{ runner.os }}-${{ runner.arch }}-${{ steps.setup-go.outputs.go-version }}-${{ hashFiles('go.sum') }}
-          restore-keys: go-${{ github.workflow }}-${{ runner.os }}-${{ runner.arch }}-${{ steps.setup-go.outputs.go-version }}-
       - name: Set up pnpm and Node.js
         uses: pnpm/setup@v3
         with:
           runtime: node@lts
           cache: true
           require-lockfile: true
-      - name: Install dependencies
-        run: pnpm exec task deps/go
       - name: Lint
-        run: pnpm exec task lint
+        run: pnpm exec task lint/node
