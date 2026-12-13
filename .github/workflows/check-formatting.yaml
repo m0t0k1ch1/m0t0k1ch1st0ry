@@ -1,10 +1,10 @@
-name: lint
+name: check-formatting
 on:
   push:
     branches:
       - "**"
 jobs:
-  lint:
+  check-formatting:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -15,5 +15,5 @@ jobs:
           runtime: node@lts
           cache: true
           require-lockfile: true
-      - name: Lint
+      - name: Check formatting
         run: pnpm exec prettier --check .
