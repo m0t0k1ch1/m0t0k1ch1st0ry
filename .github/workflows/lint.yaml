@@ -28,8 +28,8 @@ jobs:
         with:
           runtime: node@lts
           cache: true
-          require-lockfile: true
+          install: false
       - name: Install dependencies
-        run: pnpm exec task deps/go
+        run: go tool task deps
       - name: Lint
-        run: pnpm exec task lint
+        run: go tool task lint
