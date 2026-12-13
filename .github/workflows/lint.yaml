@@ -16,4 +16,4 @@ jobs:
           cache: true
           require-lockfile: true
       - name: Lint
-        run: pnpm exec task lint/node
+        run: pnpm exec prettier --check .
