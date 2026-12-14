@@ -14,6 +14,8 @@ title: 'ledger の構造'
 
 ## 2 つの層と、それを縛る schema
 
+{{< figure src="/img/entry/ledger-structure.svg" alt="schema という枠の中に source（議論の記録）と state（現在の共通認識）の 2 つの箱があり、source から state へ蒸留の矢印が引かれた図" caption="ledger の構造。source と state の 2 つの層を、schema が縛ります。" >}}
+
 ledger の中身は、大きく 2 つの層に分かれます。`source/` に置く議論の記録と、`state/` に置く現在の共通認識です。どちらも、中身が積み上がっていく場所です。
 
 これに対して schema は、場所ではありません。2 つの層の形と使い方を決めるもので、ledger では `README.md` がその正本です。source と state が綺麗に並ぶ層であるのに対して、schema はその上に立って 2 つを縛ります。並べて「3 層」と呼ぶと、この性質の違いが平らになってしまいます。
