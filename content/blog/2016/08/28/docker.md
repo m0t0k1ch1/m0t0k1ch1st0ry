@@ -23,7 +23,7 @@ $ sudo osx/uninstall.sh
 
 ## Docker for Mac をインストールする
 
-「[Getting Started with Docker for Mac](https://docs.docker.com/docker-for-mac)」の手順に従って、stable の方をインストール。簡単。
+[Getting Started with Docker for Mac](https://docs.docker.com/docker-for-mac) の手順に従って、stable の方をインストール。簡単。
 
 インストールできたらバージョンを確認。
 

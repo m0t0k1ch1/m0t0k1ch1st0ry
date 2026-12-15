@@ -42,7 +42,7 @@ Scylla が使用するポートに関しては [公式ドキュメント](https:
 
 ### Scylla をインストールする
 
-基本的には [公式ドキュメント](http://docs.scylladb.com/getting-started/ubuntu-16-04) を参考に進めていけばよいが、「[Scylla production recommendation](https://github.com/scylladb/scylla/wiki/Scylla-production-recommendation)」に以下の記載があることに注意。
+基本的には [公式ドキュメント](http://docs.scylladb.com/getting-started/ubuntu-16-04) を参考に進めていけばよいが、[Scylla production recommendation](https://github.com/scylladb/scylla/wiki/Scylla-production-recommendation) に以下の記載があることに注意。
 
 > Out of all of the above, setting the file system to XFS is the most important and mandatory for production. Scylla will significantly slow down without it.
 
