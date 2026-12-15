@@ -333,7 +333,7 @@ function finalizeAuction() public atStage(Stages.AuctionStarted)
 
 さらにこの後、別の function によって、入札額と `final_price` に基づいたトークンの分配処理が行われます。ここで、総トークン販売量である 5,0000 万 RDN が全て入札者に分配されます。これが、`DutchAuction` コントラクトの冒頭に記載されていた「一定数のトークンをオークションを利用して分配する」という行為に該当します。
 
-分配処理を行う function についての説明は割愛しますが、詳しく知りたい方は、是非 [実際のコントラクト](https://etherscan.io/address/0xb5e5585d0057501c91c48094029a6f4fb10b5a01#code)を見てみてください。なお、コントラクトで実際にどのような値が使われたかも [こちら](https://etherscan.io/address/0xb5e5585d0057501c91c48094029a6f4fb10b5a01#readContract) から確認できます。例えば `final_price` は 2190632199853296 となっていますので、最終的な RDN トークンの価格は約 0.0022 ETH/RDN だったということがわかります。
+分配処理を行う function についての説明は割愛しますが、詳しく知りたい方は、是非 [実際のコントラクト](https://etherscan.io/address/0xb5e5585d0057501c91c48094029a6f4fb10b5a01#code) を見てみてください。なお、コントラクトで実際にどのような値が使われたかも [こちら](https://etherscan.io/address/0xb5e5585d0057501c91c48094029a6f4fb10b5a01#readContract) から確認できます。例えば `final_price` は 2190632199853296 となっていますので、最終的な RDN トークンの価格は約 0.0022 ETH/RDN だったということがわかります。
 
 ### 3-2. Gnosis のダッチオークションとの違いについて
 

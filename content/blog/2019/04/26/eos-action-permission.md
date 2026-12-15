@@ -12,7 +12,7 @@ EOS 上で複数の contract をまたいだシステムを実装したい場合
 
 ## 課題
 
-横断的（ex. [猫](https://www.cryptokitties.co)を食う[ゾンビ](https://cryptozombies.io)）・縦断的（ex. レイヤー構造化）なニーズの下、別の contract とやりとりする contract を実装したいシーンは往々にして存在する。また、こういった contract は、ユーザーの permission で別の contract の action を実行したい（プロキシのような役割を担いたい）ことが多いと思われる。
+横断的（ex. [猫](https://www.cryptokitties.co) を食う [ゾンビ](https://cryptozombies.io)）・縦断的（ex. レイヤー構造化）なニーズの下、別の contract とやりとりする contract を実装したいシーンは往々にして存在する。また、こういった contract は、ユーザーの permission で別の contract の action を実行したい（プロキシのような役割を担いたい）ことが多いと思われる。
 
 このような場合、基本的には下図のような構成になる。
 
