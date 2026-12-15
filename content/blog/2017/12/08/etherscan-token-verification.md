@@ -25,7 +25,7 @@ https://ropsten.etherscan.io/address/0x1514e87adb657288060d820c6bffa86b70382f6e#
 
 ## 準備
 
-まず、truffle 自体にがっちゃんこする機能はなさそう。[Feature request: Export code for etherscan verification #564](https://github.com/trufflesuite/truffle/issues/564) という issue が立ってはいたが、執筆時点ではまだ未実装。
+まず、truffle 自体にがっちゃんこする機能はなさそう。「[Feature request: Export code for etherscan verification #564](https://github.com/trufflesuite/truffle/issues/564)」という issue が立ってはいたが、執筆時点ではまだ未実装。
 
 便利ツールがないか探してみたところ、どうやら [solidity-flattener](https://github.com/BlockCatIO/solidity-flattener) を使えば簡単にがっちゃんこできるらしい。使うには solc が必要とのこと。
 

@@ -35,7 +35,7 @@ Scalatra？Slick？という方は [こちらのエントリ]({{< ref "/blog/201
 
 ### Option と match による null ハンドリング
 
-[Scala の Option ステキさについてアツく語ってみる](http://yuroyoro.hatenablog.com/entry/20100710/1278763193) に書かれていることを実際にコード書いて体感した感じです。非常に勉強になりました。
+「[Scala の Option ステキさについてアツく語ってみる](http://yuroyoro.hatenablog.com/entry/20100710/1278763193)」に書かれていることを実際にコード書いて体感した感じです。非常に勉強になりました。
 
 簡単にまとめると、Java では `null` を扱うにあたって
 

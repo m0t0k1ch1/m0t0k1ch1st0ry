@@ -2,10 +2,10 @@
 authors: ['m0t0k1ch1']
 date: '2015-10-12T11:17:19+09:00'
 tags: ['others']
-title: '渋いい感じの Keynote テーマ「ash」'
+title: '渋いい感じの Keynote テーマ ash'
 ---
 
-[Azusa Colors](http://sanographix.github.io/azusa-colors) を参考にして、表題の通りのものをつくってみました。実際に「ash」を使ってつくった紹介プレゼンがこちら。
+[Azusa Colors](http://sanographix.github.io/azusa-colors) を参考にして、表題の通りのものをつくってみました。実際に ash を使ってつくった紹介プレゼンがこちら。
 
 {{< speakerdeck "f7e385e224b44c5dbc7f25ad26aa35cc" "1.3333333333333333" >}}
 

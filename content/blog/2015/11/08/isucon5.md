@@ -6,7 +6,7 @@ tags: ['isucon']
 title: 'ISUCON5 と chatzmers - 本戦解脱編'
 ---
 
-予選に引き続き、[ISUCON5](http://isucon.net/archives/45869121.html) 本戦にチーム「**chatzmers**」として参加してきました。運営の皆さんへの感謝と今の想いを来年の自分に伝えるためにメモ。
+予選に引き続き、[ISUCON5](http://isucon.net/archives/45869121.html) 本戦にチーム「chatzmers」として参加してきました。運営の皆さんへの感謝と今の想いを来年の自分に伝えるためにメモ。
 
 <!--more-->
 

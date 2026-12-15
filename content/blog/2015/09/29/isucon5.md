@@ -5,7 +5,7 @@ tags: ['isucon', 'perl']
 title: 'ISUCON5 と chatzmers - 予選 4 位通過編'
 ---
 
-[ISUCON5](http://isucon.net/archives/44132090.html) の予選 2 日目にチーム「**chatzmers**」として参加し、[予選 2 日目 2 位・総合 4 位通過](http://isucon.net/archives/45532743.html) という結果を残すことができました。
+[ISUCON5](http://isucon.net/archives/44132090.html) の予選 2 日目にチーム「chatzmers」として参加し、[予選 2 日目 2 位・総合 4 位通過](http://isucon.net/archives/45532743.html) という結果を残すことができました。
 
 まず、チームメイトであり [弊社](http://www.kayac.com) の 2013 新卒で同期でもある [@Maco_Tasu](https://twitter.com/Maco_Tasu) と [@rg_gs](https://twitter.com/rg_gs) に感謝。そして、運営チームの皆様にも感謝。ボリューム感とやりがいのある問題で、最後まで ISUCON を楽しむことができました。
 
@@ -22,7 +22,7 @@ title: 'ISUCON5 と chatzmers - 予選 4 位通過編'
 
 一般的にシルバーウィークと呼ばれていた期間は浮世の輪廻から解脱して ISUCON4 の復習と準備に捧げました。やったことをざっくり並べると以下のような感じです。
 
-- [ISUCON の勝ち方](https://www.youtube.com/watch?t=2&v=vl1mYTq1ZYI) を何回か見て頭に入れる
+- 「[ISUCON の勝ち方](https://www.youtube.com/watch?t=2&v=vl1mYTq1ZYI)」を何回か見て頭に入れる
 - kataribe や pt-query-digest などの解析系ツールの基本的な扱い方を把握して、実際に手を動かして使ってみる
 - 実際に ISUCON4 の予選問題を GCP に立てて、50,000 くらいのスコアを出せるまで地道にチューニング
 - 予選前日に公開された tkuchiki さんの [alp](https://github.com/tkuchiki/alp) も基本的な扱い方を把握して、実際に手を動かして使ってみる（本当にお世話になりました）
@@ -38,7 +38,7 @@ title: 'ISUCON5 と chatzmers - 予選 4 位通過編'
 
 ### 早朝
 
-ただひたすらに精神統一。事情があってオフィスに宿泊していたので、6 時起きしてサウナに行って帰ってきてトイレの個室で事変の [能動的三分間](https://soundcloud.com/amanojack18/4min-mix-1) をただひたすらリピート。
+ただひたすらに精神統一。事情があってオフィスに宿泊していたので、6 時起きしてサウナに行って帰ってきてトイレの個室で事変の「[能動的三分間](https://soundcloud.com/amanojack18/4min-mix-1)」をただひたすらリピート。
 
 {{< x user="m0t0k1ch1" id="647889420553613313" >}}
 {{< x user="m0t0k1ch1" id="647919294932619265" >}}
