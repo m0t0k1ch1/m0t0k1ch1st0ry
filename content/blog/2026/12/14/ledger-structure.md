@@ -16,7 +16,7 @@ title: 'ledger の構造'
 
 ## 2 つの層と、それを縛る schema
 
-{{< figure src="/img/entry/ledger-structure.svg" alt="schema という枠の中に source（議論の記録）と state（現在の共通認識）の 2 つの箱があり、source から state へ蒸留の矢印が引かれた図" caption="私たちの ledger の場合。source と state の 2 つの層を、schema が縛ります。" >}}
+{{< figure src="/img/entry/ledger-structure.svg" alt="schema という枠の中に source（議論の記録）と state（現在の共通認識）の 2 つの箱があり、source から state へ蒸留の矢印が引かれた図" caption="ledger の構造。source と state の 2 つの層を、schema が縛ります。" >}}
 
 ledger の中身は、source と state という 2 つの層に分かれます。どちらも、中身が積み上がっていく場所です。私たちの ledger では、それぞれ `source/` と `state/` というディレクトリに置いています。
 

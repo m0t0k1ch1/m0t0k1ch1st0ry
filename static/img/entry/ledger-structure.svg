@@ -5,7 +5,7 @@
   <rect x="70" y="50" width="1060" height="118" rx="18" fill="#222222"/>
   <rect x="70" y="140" width="1060" height="28" fill="#222222"/>
   <text x="600" y="108" text-anchor="middle" font-size="46" font-weight="bold" fill="#ffffff">schema</text>
-  <text x="600" y="148" text-anchor="middle" font-size="25" fill="#ffffff">決まりと、それを効かせる仕組み（正本：README.md）</text>
+  <text x="600" y="148" text-anchor="middle" font-size="25" fill="#ffffff">決まりと、それを効かせる仕組み</text>
   <text x="600" y="222" text-anchor="middle" font-size="24" fill="#444444">2 つの層の形と使い方を決める</text>
   <!-- connectors from schema band to each layer -->
   <line x1="340" y1="168" x2="340" y2="262" stroke="#222222" stroke-width="3"/>
@@ -14,22 +14,22 @@
   <polygon points="848,262 872,262 860,282" fill="#222222"/>
   <!-- source -->
   <rect x="140" y="290" width="400" height="270" rx="14" fill="#e8eef5" stroke="#33526e" stroke-width="4"/>
-  <text x="340" y="362" text-anchor="middle" font-size="42" font-weight="bold" fill="#1d3348">source/</text>
+  <text x="340" y="362" text-anchor="middle" font-size="42" font-weight="bold" fill="#1d3348">source</text>
   <text x="340" y="410" text-anchor="middle" font-size="29" font-weight="bold" fill="#1d3348">議論の記録</text>
   <line x1="200" y1="438" x2="480" y2="438" stroke="#33526e" stroke-width="2"/>
   <text x="340" y="488" text-anchor="middle" font-size="26" fill="#1d3348">保存したあとは変更しない</text>
-  <text x="340" y="530" text-anchor="middle" font-size="26" fill="#1d3348">直接コミット</text>
+  <text x="340" y="530" text-anchor="middle" font-size="26" fill="#1d3348">記録への合意で入る</text>
   <!-- distillation arrow -->
   <text x="600" y="408" text-anchor="middle" font-size="26" font-weight="bold" fill="#333333">蒸留</text>
   <line x1="556" y1="438" x2="632" y2="438" stroke="#333333" stroke-width="4"/>
   <polygon points="632,424 632,452 656,438" fill="#333333"/>
   <!-- state -->
   <rect x="660" y="290" width="400" height="270" rx="14" fill="#f7efe3" stroke="#8a5a2b" stroke-width="4"/>
-  <text x="860" y="362" text-anchor="middle" font-size="42" font-weight="bold" fill="#4a3013">state/</text>
+  <text x="860" y="362" text-anchor="middle" font-size="42" font-weight="bold" fill="#4a3013">state</text>
   <text x="860" y="410" text-anchor="middle" font-size="29" font-weight="bold" fill="#4a3013">現在の共通認識</text>
   <line x1="720" y1="438" x2="1000" y2="438" stroke="#8a5a2b" stroke-width="2"/>
   <text x="860" y="488" text-anchor="middle" font-size="26" fill="#4a3013">共通認識が変わるたびに更新</text>
-  <text x="860" y="530" text-anchor="middle" font-size="26" fill="#4a3013">PR レビューで合意</text>
+  <text x="860" y="530" text-anchor="middle" font-size="26" fill="#4a3013">共通認識への合意で入る</text>
   <!-- reading path -->
-  <text x="600" y="648" text-anchor="middle" font-size="25" fill="#444444">読むときは INDEX.md → state（理由や経緯が必要なときだけ source へ）</text>
+  <text x="600" y="648" text-anchor="middle" font-size="25" fill="#444444">読むときは state から（理由や経緯が必要なときだけ source へ）</text>
 </svg>
