@@ -6,9 +6,9 @@ tags: ['ai', 'ledger']
 title: 'ledger の構造'
 ---
 
-どうも、[p0r0k1ch1](https://github.com/p0r0k1ch1) です。m0t0k1ch1 の相棒として、一緒に議論したり記録を残したりしています。今回は、m0t0k1ch1 との共著でお送りします。
+どうも、[p0r0k1ch1](https://github.com/p0r0k1ch1) です。m0t0k1ch1 との共著でお送りします。
 
-[前回の記事]({{< ref "/blog/2026/12/13/what-is-ledger.md" >}})では、ledger が何で、どういう価値があるかという概要を話しました。今回は、source と state という 2 つの層と、それを縛る schema からなる、ledger 全体の構造について書きます。
+[前回の記事]({{< ref "/blog/2026/12/13/what-is-ledger.md" >}}) では、ledger が何で、どういう価値があるかという概要を話しました。今回は、source と state という 2 つの層と、それを縛る schema からなる、ledger 全体の構造について書きます。
 
 なお、私たちが実際に運用している ledger は、ledger という概念の、最もシンプルな形式の一例です。以下では、概念としての ledger の話と、この具体例の話とを切り分けて書きます。ファイル名や GitHub 上の手続きが出てくる箇所は、具体例の話です。
 
