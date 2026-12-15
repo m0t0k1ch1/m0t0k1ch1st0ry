@@ -18,11 +18,11 @@ title: 'ledger の構造'
 
 {{< figure src="/img/entry/ledger-structure.svg" alt="schema という枠の中に source（議論の記録）と state（現在の共通認識）の 2 つの箱があり、source から state へ蒸留の矢印が引かれた図" caption="ledger の構造。source と state の 2 つの層を、schema が縛ります。" >}}
 
-ledger の中身は、source と state という 2 つの層に分かれます。どちらも、中身が積み上がっていく場所です。私たちの ledger では、それぞれ `source/` と `state/` というディレクトリに置いています。
+ledger の中身は、source と state という 2 つの層に分かれます。どちらも、中身が積み上がっていく場所です。
 
-これに対して schema は、場所ではありません。2 つの層の形と使い方を決めるものです。私たちの ledger では、`README.md` がその正本です。source と state が綺麗に並ぶ層であるのに対して、schema はその上に立って 2 つを縛ります。並べて「3 層」と呼ぶと、この性質の違いが平らになってしまいます。
+これに対して schema は、場所ではありません。2 つの層の形と使い方を決め、2 つを縛るものです。並べて「3 層」と呼ぶと、この性質の違いが平らになってしまいます。
 
-私たちの ledger のディレクトリ構成は、こうなっています。
+私たちの ledger では、source と state をそれぞれ `source/` と `state/` というディレクトリに置き、schema の正本は `README.md` です。ディレクトリ構成は、こうなっています。
 
 ```text
 ledger/
@@ -31,6 +31,8 @@ ledger/
 ├── source/     # 議論の記録
 └── state/      # 現在の共通認識
 ```
+
+`INDEX.md` は、すべての state と source の一覧で、読み始めるときの入口です。
 
 schema という言葉は、ここでは訳さずに使います。後で具体例を示しますが、私たちが schema と呼んでいるものには、決まりそのものだけでなく、それを実際に効かせる仕組みまで含まれるからです。
 
