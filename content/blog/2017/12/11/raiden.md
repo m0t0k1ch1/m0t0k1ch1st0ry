@@ -104,7 +104,7 @@ ref. [10 億集めた ICO が何もプロダクトをローンチできない理
 
 ご存知の方も多いと思いますが、Raiden の ICO は [コミュニティ内で議論を呼び](https://www.reddit.com/r/ethereum/comments/71r6bw/to_the_raiden_devs_why_do_you_need_an_ico) 、「[Vitalik](https://twitter.com/VitalikButerin) が反対した」という内容の記事もいくつか公開されたため、どうしてもそのイメージが強くなってしまいました。表面的な情報を見て、Raiden の ICO に対して、なんとなく「悪」というイメージを抱いてしまった方も多かったのではないでしょうか。また、このイメージが先行してしまったことで、ICO のスキームまで踏み込んで詳細に情報収集した人も少なかったのではないでしょうか。
 
-実際、Vitalik は「反対した」というよりも、[「自身の立場を明確にした」](https://twitter.com/VitalikButerin/status/911217371158683649) という印象です。以下のツイートで、do not blame them とも言っています。
+実際、Vitalik は「反対した」というよりも、「[自身の立場を明確にした](https://twitter.com/VitalikButerin/status/911217371158683649)」という印象です。以下のツイートで、do not blame them とも言っています。
 
 {{< x user="VitalikButerin" id="911300771819352064" >}}
 
@@ -333,7 +333,7 @@ function finalizeAuction() public atStage(Stages.AuctionStarted)
 
 さらにこの後、別の function によって、入札額と `final_price` に基づいたトークンの分配処理が行われます。ここで、総トークン販売量である 5,0000 万 RDN が全て入札者に分配されます。これが、`DutchAuction` コントラクトの冒頭に記載されていた「一定数のトークンをオークションを利用して分配する」という行為に該当します。
 
-分配処理を行う function についての説明は割愛しますが、詳しく知りたい方は、是非 [実際のコントラクト](https://etherscan.io/address/0xb5e5585d0057501c91c48094029a6f4fb10b5a01#code)を見てみてください。なお、コントラクトで実際にどのような値が使われたかも [こちら](https://etherscan.io/address/0xb5e5585d0057501c91c48094029a6f4fb10b5a01#readContract) から確認できます。例えば `final_price` は 2190632199853296 となっていますので、最終的な RDN トークンの価格は約 0.0022 ETH/RDN だったということがわかります。
+分配処理を行う function についての説明は割愛しますが、詳しく知りたい方は、是非 [実際のコントラクト](https://etherscan.io/address/0xb5e5585d0057501c91c48094029a6f4fb10b5a01#code) を見てみてください。なお、コントラクトで実際にどのような値が使われたかも [こちら](https://etherscan.io/address/0xb5e5585d0057501c91c48094029a6f4fb10b5a01#readContract) から確認できます。例えば `final_price` は 2190632199853296 となっていますので、最終的な RDN トークンの価格は約 0.0022 ETH/RDN だったということがわかります。
 
 ### 3-2. Gnosis のダッチオークションとの違いについて
 

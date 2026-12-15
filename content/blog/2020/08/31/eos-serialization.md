@@ -63,7 +63,7 @@ class [[eosio::contract]] test : public contract
 };
 ```
 
-[EOSIO.CDT v1.7.0](https://github.com/EOSIO/eosio.cdt/releases/tag/v1.7.0) でコンパイルして、[jungle3 にデプロイして、](https://jungle3.bloks.io/account/s11ntest1111)`serialize` action を実行してみます。
+[EOSIO.CDT v1.7.0](https://github.com/EOSIO/eosio.cdt/releases/tag/v1.7.0) でコンパイルして、[jungle3 にデプロイ](https://jungle3.bloks.io/account/s11ntest1111) して、`serialize` action を実行してみます。
 
 ```sh
 $ cleos --url https://jungle3.cryptolions.io push action s11ntest1111 serialize '["motokichi", "21000000 POYO", 1231006505, "poyo!", false]' -p s11ntest1111@active

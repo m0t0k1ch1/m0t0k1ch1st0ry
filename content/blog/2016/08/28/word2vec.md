@@ -37,7 +37,7 @@ gensim (0.13.1)
 
 ## 青空文庫からデータを持ってくる
 
-[青空文庫](http://www.aozora.gr.jp) から好きなデータを持ってくる。自分はヘミングウェイの [「老人と海」](http://www.aozora.gr.jp/cards/001847/card57347.html) が好きなので、迷いはない。
+[青空文庫](http://www.aozora.gr.jp) から好きなデータを持ってくる。自分はヘミングウェイの「[老人と海](http://www.aozora.gr.jp/cards/001847/card57347.html)」が好きなので、迷いはない。
 
 **テキストファイル(ルビあり)** の zip（`57347_ruby_57225.zip`）をダウンロードしてもってきて unzip する。
 
