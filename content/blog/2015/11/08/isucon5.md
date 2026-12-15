@@ -18,7 +18,7 @@ title: 'ISUCON5 と chatzmers - 本戦解脱編'
 
 このエントリでは何したか詳しくは書かないので、不足している点についてはチームメイトのエントリをご参照ください。
 
-- [「ISUCON5 本選に参加しました！」](http://t1macrggs.hatenablog.jp/entry/2015/11/03/024829)@rg_gs
+- 「[ISUCON5 本選に参加しました！](http://t1macrggs.hatenablog.jp/entry/2015/11/03/024829)」@rg_gs
 
 ## よかった点
 

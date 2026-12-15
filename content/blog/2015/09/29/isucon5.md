@@ -13,8 +13,8 @@ title: 'ISUCON5 と chatzmers - 予選 4 位通過編'
 
 ということで、せっかくなので予選当日までの期間も含めてどう ISUCON5 に立ち向かったのかを自分視点で書こうと思います。不足している点についてはチームメイトのエントリをご参照いただければと思います。
 
-- [「ISUCON5 予選 4 位通過でした」](http://macotasu.hatenablog.jp/entry/2015/09/28/190442)@Maco_Tasu
-- [「ISUCON5 総合 4 位で予選突破！」](http://t1macrggs.hatenablog.jp/entry/2015/09/30/015143)@rg_gs
+- 「[ISUCON5 予選 4 位通過でした](http://macotasu.hatenablog.jp/entry/2015/09/28/190442)」@Maco_Tasu
+- 「[ISUCON5 総合 4 位で予選突破！](http://t1macrggs.hatenablog.jp/entry/2015/09/30/015143)」@rg_gs
 
 ## 当日までにやったこと
 

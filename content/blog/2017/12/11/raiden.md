@@ -104,7 +104,7 @@ ref. [10 億集めた ICO が何もプロダクトをローンチできない理
 
 ご存知の方も多いと思いますが、Raiden の ICO は [コミュニティ内で議論を呼び](https://www.reddit.com/r/ethereum/comments/71r6bw/to_the_raiden_devs_why_do_you_need_an_ico) 、「[Vitalik](https://twitter.com/VitalikButerin) が反対した」という内容の記事もいくつか公開されたため、どうしてもそのイメージが強くなってしまいました。表面的な情報を見て、Raiden の ICO に対して、なんとなく「悪」というイメージを抱いてしまった方も多かったのではないでしょうか。また、このイメージが先行してしまったことで、ICO のスキームまで踏み込んで詳細に情報収集した人も少なかったのではないでしょうか。
 
-実際、Vitalik は「反対した」というよりも、[「自身の立場を明確にした」](https://twitter.com/VitalikButerin/status/911217371158683649) という印象です。以下のツイートで、do not blame them とも言っています。
+実際、Vitalik は「反対した」というよりも、「[自身の立場を明確にした](https://twitter.com/VitalikButerin/status/911217371158683649)」という印象です。以下のツイートで、do not blame them とも言っています。
 
 {{< x user="VitalikButerin" id="911300771819352064" >}}
 

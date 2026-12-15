@@ -176,7 +176,7 @@ eia の押韻が、このフックに留まらず、ある重要な言葉と接�
 
 ## 参照
 
-- [『ユリイカ 2016 年 6 月号』](http://www.seidosha.co.jp/book/index.php?id=2924)
+- 『[ユリイカ 2016 年 6 月号](http://www.seidosha.co.jp/book/index.php?id=2924)』
 - [SEEDA について誰もが知っている二、三の事柄　あるいは語り草の束](http://bobdeema.hatenablog.com/entry/2017/01/08/224853)
 - [日本の名盤・基本の定番 ⑲（GREEN by SEEDA）](http://pto6hiphop.blog.fc2.com/blog-entry-66.html)
 
