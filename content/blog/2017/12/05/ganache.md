@@ -105,7 +105,7 @@ Advent Calendar の 2 日目の記事「[Truffle で始める Ethereum 入門 - 
 
 {{< github "m0t0k1ch1" "ERC20-token-sample" >}}
 
-[マイグレーションファイルの作成](https://qiita.com/amachino/items/8cf609f6345959ffc450#%E3%83%9E%E3%82%A4%E3%82%B0%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90) までは 2 日目の記事と同じですが、次の手順である「コントラクトのデプロイ」が異なります。
+「[マイグレーションファイルの作成](https://qiita.com/amachino/items/8cf609f6345959ffc450#%E3%83%9E%E3%82%A4%E3%82%B0%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90)」までは 2 日目の記事と同じですが、次の手順である「コントラクトのデプロイ」が異なります。
 
 コントラクトは Ganache にデプロイする必要がありますので、`truffle.js` を以下のように修正し、development ネットワークとして Ganache を登録します（Ganache の初期設定に合わせています）。
 
@@ -160,7 +160,7 @@ Saving artifacts...
 $ truffle console --network development
 ```
 
-コンソールが起動したら、2 日目の記事の [デプロイされたコントラクトの確認](https://qiita.com/amachino/items/8cf609f6345959ffc450#%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E3%81%95%E3%82%8C%E3%81%9F%E3%82%B3%E3%83%B3%E3%83%88%E3%83%A9%E3%82%AF%E3%83%88%E3%81%AE%E7%A2%BA%E8%AA%8D) と同様の手順でコントラクトの動作確認を行うことができます。
+コンソールが起動したら、2 日目の記事の「[デプロイされたコントラクトの確認](https://qiita.com/amachino/items/8cf609f6345959ffc450#%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E3%81%95%E3%82%8C%E3%81%9F%E3%82%B3%E3%83%B3%E3%83%88%E3%83%A9%E3%82%AF%E3%83%88%E3%81%AE%E7%A2%BA%E8%AA%8D)」と同様の手順でコントラクトの動作確認を行うことができます。
 
 もちろん、transfer などの各種 function 実行時に発行されたトランザクションも Ganache の GUI から確認することができます。
 

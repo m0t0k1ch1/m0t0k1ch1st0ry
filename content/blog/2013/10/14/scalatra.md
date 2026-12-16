@@ -87,7 +87,7 @@ deploy できなきゃ意味ない！ってことで deploy してみます。
   - WebSocket などもサポートしている模様
   - 個人的には懐かしくてたまらない某猫氏と双璧を成す存在らしい
 
-[Standalone deployment | Deployment | Scalatra](http://www.scalatra.org/2.2/guides/deployment/standalone.html) を見てもいまいちよくわかりませんでしたが、[scalatra で作ったプロジェクトを stand alone で使用できるように](http://takuya71.hatenablog.com/entry/2013/06/22/180808) を見てなんとかなりました。
+[Standalone deployment | Deployment | Scalatra](http://www.scalatra.org/2.2/guides/deployment/standalone.html) を見てもいまいちよくわかりませんでしたが、「[scalatra で作ったプロジェクトを stand alone で使用できるように](http://takuya71.hatenablog.com/entry/2013/06/22/180808)」を見てなんとかなりました。
 
 ### JettyLauncher.scala を作成
 

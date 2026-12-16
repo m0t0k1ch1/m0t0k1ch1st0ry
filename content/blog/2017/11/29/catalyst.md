@@ -15,7 +15,7 @@ Bitcoin さんに SegWit が導入されたこともあり、Lightning Network �
 
 で、このエントリで何をするかというと、まずは技術的な詳細にはあまり踏み込まず、Catalyst のホワイトペーパーのイントロや結論あたりをざっくり日本語に訳して、プロジェクトの全体像や Catalyst の位置付けを再確認していこうかなと。モチベーションが続いたら技術面にも踏み込んでいこうかなと思います。タイトルに ① とか書いてしまったのはその辺りを加味してですが、まあ、正直 ② が生まれるかに関しては不安でいっぱいです。
 
-それでは、以下、Catalyst のホワイトペーパーである [Enigma Catalyst: A machine-based investing platform and infrastructure for crypto-assets](https://www.enigma.co/enigma_catalyst.pdf) から、
+それでは、以下、Catalyst のホワイトペーパーである「[Enigma Catalyst: A machine-based investing platform and infrastructure for crypto-assets](https://www.enigma.co/enigma_catalyst.pdf)」から、
 
 - Abstract
 - I. INTRODUCTION

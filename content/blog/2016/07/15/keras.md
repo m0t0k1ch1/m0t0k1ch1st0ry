@@ -299,4 +299,4 @@ https://github.com/m0t0k1ch1/keras-sample/blob/master/mnist_mlp.py
 
 ## 次
 
-[DeepMind](https://deepmind.com) の思想に近づいていきたいので、[DQNをKerasとTensorFlowとOpenAI Gymで実装する](https://elix-tech.github.io/ja/2016/06/29/dqn-ja.html) っぽいことをやってみたい。
+[DeepMind](https://deepmind.com) の思想に近づいていきたいので、「[DQNをKerasとTensorFlowとOpenAI Gymで実装する](https://elix-tech.github.io/ja/2016/06/29/dqn-ja.html)」っぽいことをやってみたい。

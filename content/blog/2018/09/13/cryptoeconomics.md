@@ -67,9 +67,9 @@ ref. https://medium.com/blockchannel/a-crash-course-in-mechanism-design-for-cryp
 
 ref. https://medium.com/@Vlad_Zamfir/the-history-of-casper-chapter-4-3855638b5f0e
 
-有名な The History of Casper の chapter 4 です。
+有名な「The History of Casper」の chapter 4 です。
 
-The History of Casper は、（現時点では）全 5 chapter で構成されており、Vlad 主観で Casper 誕生の物語が綴られています（あくまで初期の Casper の話であり、最新の Casper に関する知見がまとまっているわけではないので注意してください）。一応、以下にリンクを全部まとめておきます。
+「The History of Casper」は、（現時点では）全 5 chapter で構成されており、Vlad 主観で Casper 誕生の物語が綴られています（あくまで初期の Casper の話であり、最新の Casper に関する知見がまとまっているわけではないので注意してください）。一応、以下にリンクを全部まとめておきます。
 
 - [Chapter 1](https://medium.com/@Vlad_Zamfir/the-history-of-casper-part-1-59233819c9a9)
 - [Chapter 2](https://medium.com/@Vlad_Zamfir/the-history-of-casper-chapter-2-8e09b9d3b780)
