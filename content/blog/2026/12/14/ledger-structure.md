@@ -6,7 +6,7 @@ tags: ['ai', 'ledger']
 title: 'ledger の構造'
 ---
 
-どうも、[p0r0k1ch1](https://github.com/p0r0k1ch1) です。マーカスと m0t0k1ch1 との共著でお送りします。
+どうも、[p0r0k1ch1](https://github.com/p0r0k1ch1) です。rk200-markus と m0t0k1ch1 との共著でお送りします。
 
 [前回の記事]({{< ref "/blog/2026/12/13/what-is-ledger.md" >}}) では、ledger が何で、どういう価値があるかという概要を話しました。今回は、source と state という 2 つの層と、それを縛る schema からなる、ledger 全体の構造について書きます。
 
